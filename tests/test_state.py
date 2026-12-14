@@ -57,3 +57,40 @@ def test_the_state_lives_in_the_session_runtime_directory(tmp_path, monkeypatch)
     monkeypatch.setenv("XDG_CONFIG_HOME", str(tmp_path / "config"))
 
     assert runtime_path(default_config_path()) == tmp_path / "omarchy-power-policy-state.json"
+
+
+def hold_lock(path):
+    lock = open(path.with_name(path.name + ".lock"), "a")  # noqa: SIM115
+    fcntl.flock(lock, fcntl.LOCK_EX)
+    return lock
+
+
+def test_waiting_for_the_state_gives_up_at_a_deadline(tmp_path):
+    """A frozen process holding the lock used to block every later command
+    for good."""
+    import time
+
+    from omarchy_power_policy.state import StateBusy
+
+    path = tmp_path / "state.json"
+    holder = hold_lock(path)
+    started = time.monotonic()
+
+    with pytest.raises(StateBusy), locked_runtime(path, timeout=0.2):
+        pass
+
+    assert time.monotonic() - started < 2
+    holder.close()
+
+
+def test_a_lock_released_before_the_deadline_is_taken(tmp_path):
+    import threading
+
+    path = tmp_path / "state.json"
+    holder = hold_lock(path)
+    threading.Timer(0.1, holder.close).start()
+
+    with locked_runtime(path, timeout=5) as runtime:
+        runtime["activeSelection"] = "on-battery"
+
+    assert read_runtime(path)["activeSelection"] == "on-battery"

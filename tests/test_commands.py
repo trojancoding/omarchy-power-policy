@@ -231,3 +231,21 @@ def test_a_failure_is_reported_with_its_reason(session):
         "Could not apply internal display refresh rate: Refresh rate stayed at 165.00 Hz"
     ]
     assert reply["lastReport"]["errors"] == reply["sync"]["errors"]
+
+
+def test_a_command_that_cannot_get_the_state_reports_it_is_busy(session, monkeypatch):
+    import fcntl
+
+    from omarchy_power_policy import state
+
+    monkeypatch.setattr(state, "LOCK_TIMEOUT_SECONDS", 0.1)
+    state_path = state.runtime_path(session.config_path)
+    lock_path = state_path.with_name(state_path.name + ".lock")
+    with open(lock_path, "a") as holder:
+        fcntl.flock(holder, fcntl.LOCK_EX)
+
+        code, reply = session.run("sync")
+
+    assert code == 1
+    assert "busy" in reply["message"]
+    assert session.machine.calls == []

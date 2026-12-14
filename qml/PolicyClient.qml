@@ -1,11 +1,13 @@
 import QtQuick
 import Quickshell.Io
+import "CommandQueue.js" as CommandQueue
 
 // Command channel to bin/omarchy-power-policy. Each reply is the full status,
 // which becomes `info`.
 //
 // Calls are queued: a Quickshell Process ignores `running = true` while it is
 // already running, so a click that landed during a refresh was dropped.
+// CommandQueue keeps only the newest command of each kind waiting.
 QtObject {
   id: root
 
@@ -30,8 +32,7 @@ QtObject {
   function sync(display) { run(display ? ["sync", "display"] : ["sync"]) }
 
   function run(args) {
-    // Every reply carries the full status, so a queued refresh is redundant.
-    root.queue = root.queue.filter(function(item) { return item[0] !== "status" }).concat([args])
+    root.queue = CommandQueue.enqueue(root.queue, args)
     root.pump()
   }
 

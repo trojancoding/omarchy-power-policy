@@ -8,6 +8,7 @@ from __future__ import annotations
 import fcntl
 import json
 import os
+import time
 from contextlib import contextmanager
 from pathlib import Path
 
@@ -49,17 +50,42 @@ def _write_runtime(path: Path, runtime: dict) -> None:
     temporary.replace(path)
 
 
+# A command holds the lock for a second or two of hyprctl; its own commands
+# time out at 15 s each. Longer than this, the holder is stuck.
+LOCK_TIMEOUT_SECONDS = 30.0
+_LOCK_POLL_SECONDS = 0.05
+
+
+class StateBusy(Exception):
+    """Another command held the state for longer than the deadline."""
+
+
 @contextmanager
-def locked_runtime(path: Path):
+def locked_runtime(path: Path, timeout: float | None = None):
     """Read-modify-write the state while holding its lock.
 
     The panel and the service both update it, and an apply spends a second or
     two in hyprctl; unlocked, whichever finished last discarded the other's
-    write. Nothing is written if the body raises.
+    write. Nothing is written if the body raises. Waiting gives up after
+    `timeout` seconds (LOCK_TIMEOUT_SECONDS by default) with StateBusy.
     """
     path.parent.mkdir(parents=True, exist_ok=True)
     with open(path.with_name(path.name + ".lock"), "a") as lock:
-        fcntl.flock(lock, fcntl.LOCK_EX)
+        _acquire(lock, LOCK_TIMEOUT_SECONDS if timeout is None else timeout)
         runtime = read_runtime(path)
         yield runtime
         _write_runtime(path, runtime)
+
+
+def _acquire(lock, timeout: float) -> None:
+    deadline = time.monotonic() + timeout
+    while True:
+        try:
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            return
+        except BlockingIOError:
+            if time.monotonic() >= deadline:
+                raise StateBusy(
+                    "Another Power Policy command is busy; nothing was changed"
+                ) from None
+            time.sleep(_LOCK_POLL_SECONDS)

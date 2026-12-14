@@ -20,6 +20,7 @@ from .adapters.system import SystemAdapters
 from .adapters.upower import read_power_source
 from .commands import Context, Machine, UsageError
 from .config import default_config_path
+from .state import StateBusy
 
 
 @dataclass(frozen=True)
@@ -60,6 +61,8 @@ def run_cli(
         payload = handler(ctx, *args)
     except UsageError as error:
         return CliResult(2, json.dumps({"message": str(error)}))
+    except StateBusy as error:
+        return CliResult(1, json.dumps({"message": str(error)}))
     return CliResult(0, json.dumps(payload))
 
 
