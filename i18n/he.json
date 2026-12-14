@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "על סוללה",
+  "source.pluggedIn": "מחובר לחשמל",
+  "panel.manual": "ידני",
+  "panel.automatic": "החלה אוטומטית",
+  "panel.automaticDescription": "משתמש בהתאמה שלמטה בכניסה למערכת ובכל פעם שמחברים או מנתקים את המטען.",
+  "panel.mapping": "התאמה",
+  "panel.applyNow": "החל עכשיו",
+  "panel.system": "מערכת",
+  "panel.systemTooltip": "ברירת המחדל של המערכת — להפסיק לנהל הגדרות אלה ולהשאיר אותן כמו שהן",
+  "panel.systemDefault": "ברירת המחדל של המערכת",
+  "profile.notConfigured": "לא מוגדר",
+  "profile.refreshUnavailable": "קצב הרענון אינו זמין",
+  "profile.changesNothing": "לא משנה דבר",
+  "panel.powerProfile": "פרופיל חשמל",
+  "panel.refreshRate": "קצב רענון",
+  "panel.noInternalDisplay": "אין תצוגה מובנית",
+  "power.power-saver": "חיסכון",
+  "power.balanced": "מאוזן",
+  "power.performance": "ביצועים"
+}

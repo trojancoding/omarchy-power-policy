@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Na bateriji",
+  "source.pluggedIn": "Na omrežju",
+  "panel.manual": "Ročno",
+  "panel.automatic": "Samodejno uveljavi",
+  "panel.automaticDescription": "Ob prijavi in vsakič, ko priključite ali izključite polnilnik, uporabi spodnjo dodelitev.",
+  "panel.mapping": "DODELITEV",
+  "panel.applyNow": "UVELJAVI ZDAJ",
+  "panel.system": "Sistem",
+  "panel.systemTooltip": "Sistemsko privzeto — prenehaj upravljati te nastavitve in jih pusti takšne, kot so",
+  "panel.systemDefault": "Sistemsko privzeto",
+  "profile.notConfigured": "ni nastavljeno",
+  "profile.refreshUnavailable": "hitrost osveževanja ni na voljo",
+  "profile.changesNothing": "ničesar ne spremeni",
+  "panel.powerProfile": "Profil napajanja",
+  "panel.refreshRate": "Hitrost osveževanja",
+  "panel.noInternalDisplay": "ni vgrajenega zaslona",
+  "power.power-saver": "Varčen",
+  "power.balanced": "Uravnotežen",
+  "power.performance": "Zmogljiv"
+}

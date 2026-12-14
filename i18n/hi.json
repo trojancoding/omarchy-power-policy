@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "बैटरी पर",
+  "source.pluggedIn": "चार्जर पर",
+  "panel.manual": "मैनुअल",
+  "panel.automatic": "अपने-आप लागू करें",
+  "panel.automaticDescription": "साइन-इन पर और जब भी आप चार्जर लगाते या निकालते हैं, नीचे दी गई मैपिंग का उपयोग करता है।",
+  "panel.mapping": "मैपिंग",
+  "panel.applyNow": "अभी लागू करें",
+  "panel.system": "सिस्टम",
+  "panel.systemTooltip": "सिस्टम डिफ़ॉल्ट — इन सेटिंग्स का प्रबंधन बंद करें और इन्हें जैसी हैं वैसी छोड़ दें",
+  "panel.systemDefault": "सिस्टम डिफ़ॉल्ट",
+  "profile.notConfigured": "कॉन्फ़िगर नहीं",
+  "profile.refreshUnavailable": "रिफ्रेश रेट उपलब्ध नहीं",
+  "profile.changesNothing": "कुछ नहीं बदलता",
+  "panel.powerProfile": "पावर प्रोफ़ाइल",
+  "panel.refreshRate": "रिफ्रेश रेट",
+  "panel.noInternalDisplay": "कोई अंतर्निहित डिस्प्ले नहीं",
+  "power.power-saver": "पावर-सेवर",
+  "power.balanced": "संतुलित",
+  "power.performance": "प्रदर्शन"
+}

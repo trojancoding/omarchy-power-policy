@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Pakai baterai",
+  "source.pluggedIn": "Pakai listrik",
+  "panel.manual": "Manual",
+  "panel.automatic": "Terapkan otomatis",
+  "panel.automaticDescription": "Menggunakan pemetaan di bawah saat masuk dan setiap kali Anda mencolokkan atau mencabut pengisi daya.",
+  "panel.mapping": "PEMETAAN",
+  "panel.applyNow": "TERAPKAN SEKARANG",
+  "panel.system": "Sistem",
+  "panel.systemTooltip": "Bawaan sistem — berhenti mengelola pengaturan ini dan biarkan apa adanya",
+  "panel.systemDefault": "Bawaan sistem",
+  "profile.notConfigured": "belum dikonfigurasi",
+  "profile.refreshUnavailable": "laju penyegaran tidak tersedia",
+  "profile.changesNothing": "tidak mengubah apa pun",
+  "panel.powerProfile": "Profil daya",
+  "panel.refreshRate": "Laju penyegaran",
+  "panel.noInternalDisplay": "tidak ada layar bawaan",
+  "power.power-saver": "Hemat daya",
+  "power.balanced": "Seimbang",
+  "power.performance": "Performa"
+}

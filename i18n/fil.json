@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Nasa baterya",
+  "source.pluggedIn": "Nakasaksak",
+  "panel.manual": "Mano-mano",
+  "panel.automatic": "Awtomatikong ilapat",
+  "panel.automaticDescription": "Ginagamit ang pagtutugma sa ibaba sa pag-sign in at tuwing magsasaksak o mag-aalis ka ng charger.",
+  "panel.mapping": "PAGTUTUGMA",
+  "panel.applyNow": "ILAPAT NGAYON",
+  "panel.system": "System",
+  "panel.systemTooltip": "Default ng system — itigil ang pamamahala sa mga setting na ito at hayaan ang mga ito kung ano sila",
+  "panel.systemDefault": "Default ng system",
+  "profile.notConfigured": "hindi naka-configure",
+  "profile.refreshUnavailable": "hindi available ang refresh rate",
+  "profile.changesNothing": "walang binabago",
+  "panel.powerProfile": "Profile ng power",
+  "panel.refreshRate": "Bilis ng pag-refresh",
+  "panel.noInternalDisplay": "walang panloob na display",
+  "power.power-saver": "Tipid",
+  "power.balanced": "Balanse",
+  "power.performance": "Pagganap"
+}

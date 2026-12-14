@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "På batteri",
+  "source.pluggedIn": "Ansluten",
+  "panel.manual": "Manuell",
+  "panel.automatic": "Tillämpa automatiskt",
+  "panel.automaticDescription": "Använder kopplingen nedan vid inloggning och varje gång du ansluter eller kopplar ur laddaren.",
+  "panel.mapping": "KOPPLING",
+  "panel.applyNow": "TILLÄMPA NU",
+  "panel.system": "System",
+  "panel.systemTooltip": "Systemstandard — sluta hantera de här inställningarna och lämna dem som de är",
+  "panel.systemDefault": "Systemstandard",
+  "profile.notConfigured": "inte konfigurerad",
+  "profile.refreshUnavailable": "uppdateringsfrekvens otillgänglig",
+  "profile.changesNothing": "ändrar ingenting",
+  "panel.powerProfile": "Effektprofil",
+  "panel.refreshRate": "Uppdateringsfrekvens",
+  "panel.noInternalDisplay": "ingen inbyggd skärm",
+  "power.power-saver": "Energispar",
+  "power.balanced": "Balanserad",
+  "power.performance": "Prestanda"
+}

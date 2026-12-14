@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Akutoitel",
+  "source.pluggedIn": "Vooluvõrgus",
+  "panel.manual": "Käsitsi",
+  "panel.automatic": "Rakenda automaatselt",
+  "panel.automaticDescription": "Kasutab allolevat vastendust sisselogimisel ja iga kord, kui laadija ühendad või lahti ühendad.",
+  "panel.mapping": "VASTENDUS",
+  "panel.applyNow": "RAKENDA KOHE",
+  "panel.system": "Süsteem",
+  "panel.systemTooltip": "Süsteemi vaikesätted — lõpeta nende sätete haldamine ja jäta need nii, nagu on",
+  "panel.systemDefault": "Süsteemi vaikesätted",
+  "profile.notConfigured": "seadistamata",
+  "profile.refreshUnavailable": "värskendussagedus pole saadaval",
+  "profile.changesNothing": "ei muuda midagi",
+  "panel.powerProfile": "Toiterežiim",
+  "panel.refreshRate": "Värskendussagedus",
+  "panel.noInternalDisplay": "sisseehitatud kuvar puudub",
+  "power.power-saver": "Säästlik",
+  "power.balanced": "Tasakaalus",
+  "power.performance": "Jõudlus"
+}

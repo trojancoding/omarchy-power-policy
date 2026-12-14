@@ -1,0 +1,25 @@
+# Development tooling only: the plugin runs from src/ through bin/omarchy-power-policy
+# and has no third-party dependencies.
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF", "PT", "PL"]
+ignore = [
+  "PLR2004",  # magic values read fine in tests and Hz constants
+  "PLR0913",  # small keyword-only constructors
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["PLC0415"]  # local imports keep a test's subject next to it
+
+[tool.ruff.lint.isort]
+known-first-party = ["omarchy_power_policy"]

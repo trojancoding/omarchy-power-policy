@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "使用電池",
+  "source.pluggedIn": "已接上電源",
+  "panel.manual": "手動",
+  "panel.automatic": "自動套用",
+  "panel.automaticDescription": "登入時以及每次接上或拔除電源時，使用下方的對應設定。",
+  "panel.mapping": "對應設定",
+  "panel.applyNow": "立即套用",
+  "panel.system": "系統",
+  "panel.systemTooltip": "系統預設 — 不再管理這些設定，維持原樣",
+  "panel.systemDefault": "系統預設",
+  "profile.notConfigured": "未設定",
+  "profile.refreshUnavailable": "無法調整更新率",
+  "profile.changesNothing": "不做任何變更",
+  "panel.powerProfile": "電源模式",
+  "panel.refreshRate": "更新率",
+  "panel.noInternalDisplay": "無內建顯示器",
+  "power.power-saver": "省電",
+  "power.balanced": "平衡",
+  "power.performance": "效能"
+}

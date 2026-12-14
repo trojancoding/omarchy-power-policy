@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "බැටරි බලයෙන්",
+  "source.pluggedIn": "විදුලියෙන්",
+  "panel.manual": "අතින්",
+  "panel.automatic": "ස්වයංක්‍රීයව යොදන්න",
+  "panel.automaticDescription": "පුරනය වන විට සහ ඔබ ආරෝපකය සම්බන්ධ කරන හෝ ඉවත් කරන සෑම විටම පහත සිතියම්ගත කිරීම භාවිත කරයි.",
+  "panel.mapping": "සිතියම්ගත කිරීම",
+  "panel.applyNow": "දැන් යොදන්න",
+  "panel.system": "පද්ධතිය",
+  "panel.systemTooltip": "පද්ධති පෙරනිමිය — මෙම සැකසුම් කළමනාකරණය නවත්වා ඒවා එලෙසම තබන්න",
+  "panel.systemDefault": "පද්ධති පෙරනිමිය",
+  "profile.notConfigured": "වින්‍යාස කර නැත",
+  "profile.refreshUnavailable": "නැවුම් අනුපාතය නොමැත",
+  "profile.changesNothing": "කිසිවක් වෙනස් නොකරයි",
+  "panel.powerProfile": "බල පැතිකඩ",
+  "panel.refreshRate": "නැවුම් අනුපාතය",
+  "panel.noInternalDisplay": "අභ්‍යන්තර සංදර්ශකයක් නැත",
+  "power.power-saver": "බල ඉතිරිය",
+  "power.balanced": "සමබර",
+  "power.performance": "කාර්ය සාධනය"
+}

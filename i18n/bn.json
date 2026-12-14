@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "ব্যাটারিতে",
+  "source.pluggedIn": "চার্জারে যুক্ত",
+  "panel.manual": "ম্যানুয়াল",
+  "panel.automatic": "স্বয়ংক্রিয়ভাবে প্রয়োগ করুন",
+  "panel.automaticDescription": "সাইন-ইনের সময় এবং যখনই আপনি চার্জার লাগান বা খোলেন, নিচের ম্যাপিং ব্যবহার করে।",
+  "panel.mapping": "ম্যাপিং",
+  "panel.applyNow": "এখনই প্রয়োগ করুন",
+  "panel.system": "সিস্টেম",
+  "panel.systemTooltip": "সিস্টেম ডিফল্ট — এই সেটিংস পরিচালনা বন্ধ করুন এবং যেমন আছে তেমন রাখুন",
+  "panel.systemDefault": "সিস্টেম ডিফল্ট",
+  "profile.notConfigured": "কনফিগার করা নেই",
+  "profile.refreshUnavailable": "রিফ্রেশ রেট উপলভ্য নয়",
+  "profile.changesNothing": "কিছুই বদলায় না",
+  "panel.powerProfile": "পাওয়ার প্রোফাইল",
+  "panel.refreshRate": "রিফ্রেশ রেট",
+  "panel.noInternalDisplay": "কোনো অন্তর্নির্মিত ডিসপ্লে নেই",
+  "power.power-saver": "সাশ্রয়ী",
+  "power.balanced": "ভারসাম্য",
+  "power.performance": "কর্মক্ষমতা"
+}

@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Akun varassa",
+  "source.pluggedIn": "Verkkovirrassa",
+  "panel.manual": "Manuaalinen",
+  "panel.automatic": "Käytä automaattisesti",
+  "panel.automaticDescription": "Käyttää alla olevaa määritystä kirjautuessa ja aina, kun kytket tai irrotat laturin.",
+  "panel.mapping": "MÄÄRITYS",
+  "panel.applyNow": "KÄYTÄ NYT",
+  "panel.system": "Järjestelmä",
+  "panel.systemTooltip": "Järjestelmän oletus — lopeta näiden asetusten hallinta ja jätä ne ennalleen",
+  "panel.systemDefault": "Järjestelmän oletus",
+  "profile.notConfigured": "ei määritetty",
+  "profile.refreshUnavailable": "virkistystaajuus ei käytettävissä",
+  "profile.changesNothing": "ei muuta mitään",
+  "panel.powerProfile": "Virtaprofiili",
+  "panel.refreshRate": "Virkistystaajuus",
+  "panel.noInternalDisplay": "ei sisäistä näyttöä",
+  "power.power-saver": "Säästötila",
+  "power.balanced": "Tasapaino",
+  "power.performance": "Tehokas"
+}

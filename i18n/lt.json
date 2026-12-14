@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Iš baterijos",
+  "source.pluggedIn": "Iš tinklo",
+  "panel.manual": "Rankinis",
+  "panel.automatic": "Taikyti automatiškai",
+  "panel.automaticDescription": "Prisijungiant ir kaskart prijungus ar atjungus kroviklį naudojamas toliau nurodytas susiejimas.",
+  "panel.mapping": "SUSIEJIMAS",
+  "panel.applyNow": "TAIKYTI DABAR",
+  "panel.system": "Sistema",
+  "panel.systemTooltip": "Sistemos numatytieji — nebevaldyti šių nustatymų ir palikti juos tokius, kokie yra",
+  "panel.systemDefault": "Sistemos numatytieji",
+  "profile.notConfigured": "nesukonfigūruota",
+  "profile.refreshUnavailable": "atnaujinimo dažnis nepasiekiamas",
+  "profile.changesNothing": "nieko nekeičia",
+  "panel.powerProfile": "Maitinimo profilis",
+  "panel.refreshRate": "Atnaujinimo dažnis",
+  "panel.noInternalDisplay": "nėra įmontuoto ekrano",
+  "power.power-saver": "Taupymas",
+  "power.balanced": "Balansas",
+  "power.performance": "Našumas"
+}

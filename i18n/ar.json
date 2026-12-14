@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "على البطارية",
+  "source.pluggedIn": "موصول بالشاحن",
+  "panel.manual": "يدوي",
+  "panel.automatic": "التطبيق تلقائيًا",
+  "panel.automaticDescription": "يستخدم التعيين أدناه عند تسجيل الدخول وكلما وصلت الشاحن أو فصلته.",
+  "panel.mapping": "التعيين",
+  "panel.applyNow": "تطبيق الآن",
+  "panel.system": "النظام",
+  "panel.systemTooltip": "الإعداد الافتراضي للنظام — التوقف عن إدارة هذه الإعدادات وتركها كما هي",
+  "panel.systemDefault": "الإعداد الافتراضي للنظام",
+  "profile.notConfigured": "غير مُعد",
+  "profile.refreshUnavailable": "معدل التحديث غير متاح",
+  "profile.changesNothing": "لا يغيّر شيئًا",
+  "panel.powerProfile": "ملف الطاقة",
+  "panel.refreshRate": "معدل التحديث",
+  "panel.noInternalDisplay": "لا توجد شاشة مدمجة",
+  "power.power-saver": "موفر الطاقة",
+  "power.balanced": "متوازن",
+  "power.performance": "عالي الأداء"
+}

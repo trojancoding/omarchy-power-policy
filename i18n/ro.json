@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Pe baterie",
+  "source.pluggedIn": "La priză",
+  "panel.manual": "Manual",
+  "panel.automatic": "Aplică automat",
+  "panel.automaticDescription": "Folosește asocierea de mai jos la autentificare și de fiecare dată când conectezi sau deconectezi încărcătorul.",
+  "panel.mapping": "ASOCIERE",
+  "panel.applyNow": "APLICĂ ACUM",
+  "panel.system": "Sistem",
+  "panel.systemTooltip": "Implicit de sistem — nu mai gestiona aceste setări și lasă-le așa cum sunt",
+  "panel.systemDefault": "Implicit de sistem",
+  "profile.notConfigured": "neconfigurat",
+  "profile.refreshUnavailable": "rată de reîmprospătare indisponibilă",
+  "profile.changesNothing": "nu schimbă nimic",
+  "panel.powerProfile": "Profil energie",
+  "panel.refreshRate": "Rată de reîmprospătare",
+  "panel.noInternalDisplay": "fără ecran integrat",
+  "power.power-saver": "Economisire",
+  "power.balanced": "Echilibrat",
+  "power.performance": "Performanță"
+}

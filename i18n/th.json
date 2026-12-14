@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "ใช้แบตเตอรี่",
+  "source.pluggedIn": "เสียบปลั๊กอยู่",
+  "panel.manual": "ปรับเอง",
+  "panel.automatic": "ใช้โดยอัตโนมัติ",
+  "panel.automaticDescription": "ใช้การจับคู่ด้านล่างเมื่อลงชื่อเข้าใช้ และทุกครั้งที่คุณเสียบหรือถอดสายชาร์จ",
+  "panel.mapping": "การจับคู่",
+  "panel.applyNow": "ใช้ทันที",
+  "panel.system": "ระบบ",
+  "panel.systemTooltip": "ค่าเริ่มต้นของระบบ — หยุดจัดการการตั้งค่าเหล่านี้และปล่อยไว้ตามเดิม",
+  "panel.systemDefault": "ค่าเริ่มต้นของระบบ",
+  "profile.notConfigured": "ยังไม่ได้ตั้งค่า",
+  "profile.refreshUnavailable": "ใช้อัตรารีเฟรชไม่ได้",
+  "profile.changesNothing": "ไม่เปลี่ยนแปลงอะไร",
+  "panel.powerProfile": "โปรไฟล์พลังงาน",
+  "panel.refreshRate": "อัตรารีเฟรช",
+  "panel.noInternalDisplay": "ไม่มีจอภาพในตัว",
+  "power.power-saver": "ประหยัดไฟ",
+  "power.balanced": "สมดุล",
+  "power.performance": "ประสิทธิภาพ"
+}

@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "バッテリー駆動中",
+  "source.pluggedIn": "電源接続中",
+  "panel.manual": "手動",
+  "panel.automatic": "自動で適用",
+  "panel.automaticDescription": "サインイン時と、電源をつなぐ・外すたびに下の割り当てを使います。",
+  "panel.mapping": "割り当て",
+  "panel.applyNow": "今すぐ適用",
+  "panel.system": "システム",
+  "panel.systemTooltip": "システムの既定 — これらの設定の管理をやめ、現状のままにします",
+  "panel.systemDefault": "システムの既定",
+  "profile.notConfigured": "未設定",
+  "profile.refreshUnavailable": "リフレッシュレートを変更できません",
+  "profile.changesNothing": "何も変更しません",
+  "panel.powerProfile": "電源プロファイル",
+  "panel.refreshRate": "リフレッシュレート",
+  "panel.noInternalDisplay": "内蔵ディスプレイなし",
+  "power.power-saver": "省電力",
+  "power.balanced": "バランス",
+  "power.performance": "パフォーマンス"
+}

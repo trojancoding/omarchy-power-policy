@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Kwenye betri",
+  "source.pluggedIn": "Imechomekwa",
+  "panel.manual": "Mwongozo",
+  "panel.automatic": "Tekeleza kiotomatiki",
+  "panel.automaticDescription": "Hutumia upangaji ulio hapa chini unapoingia na kila unapochomeka au kuchomoa chaja.",
+  "panel.mapping": "UPANGAJI",
+  "panel.applyNow": "TEKELEZA SASA",
+  "panel.system": "Mfumo",
+  "panel.systemTooltip": "Chaguo-msingi la mfumo — acha kudhibiti mipangilio hii na uiache ilivyo",
+  "panel.systemDefault": "Chaguo-msingi la mfumo",
+  "profile.notConfigured": "haijasanidiwa",
+  "profile.refreshUnavailable": "kiwango cha marudio hakipatikani",
+  "profile.changesNothing": "haibadilishi chochote",
+  "panel.powerProfile": "Wasifu wa nguvu",
+  "panel.refreshRate": "Kiwango cha marudio",
+  "panel.noInternalDisplay": "hakuna skrini ya ndani",
+  "power.power-saver": "Okoa nguvu",
+  "power.balanced": "Uwiano",
+  "power.performance": "Utendaji"
+}

@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Ar ceallra",
+  "source.pluggedIn": "Ar líonra",
+  "panel.manual": "De Láimh",
+  "panel.automatic": "Cuir i bhfeidhm go huathoibríoch",
+  "panel.automaticDescription": "Úsáideann sé an mhapáil thíos nuair a shíníonn tú isteach agus gach uair a phlugálann tú isteach nó amach.",
+  "panel.mapping": "MAPÁIL",
+  "panel.applyNow": "CUIR I BHFEIDHM ANOIS",
+  "panel.system": "Córas",
+  "panel.systemTooltip": "Réamhshocrú an chórais — stop ag bainistiú na socruithe seo agus fág mar atá siad",
+  "panel.systemDefault": "Réamhshocrú an chórais",
+  "profile.notConfigured": "gan chumrú",
+  "profile.refreshUnavailable": "níl an ráta athnuachana ar fáil",
+  "profile.changesNothing": "ní athraíonn sé aon rud",
+  "panel.powerProfile": "Próifíl cumhachta",
+  "panel.refreshRate": "Ráta athnuachana",
+  "panel.noInternalDisplay": "gan scáileán ionsuite",
+  "power.power-saver": "Coigilt",
+  "power.balanced": "Cothrom",
+  "power.performance": "Feidhmíocht"
+}

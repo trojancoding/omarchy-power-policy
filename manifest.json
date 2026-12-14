@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "trojancoding.power-policy",
+  "name": "Power Policy",
+  "version": "1.0.0",
+  "author": "trojancoding",
+  "license": "MIT",
+  "description": "Switch the power profile and laptop screen refresh rate automatically when you plug in or unplug.",
+  "kinds": ["bar-widget", "service"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml",
+    "service": "Service.qml"
+  },
+  "barWidget": {
+    "displayName": "Power Policy",
+    "description": "Power profile and laptop refresh rate for battery and plugged in.",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

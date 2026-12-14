@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Batareyada",
+  "source.pluggedIn": "Tarmoqda",
+  "panel.manual": "Qo‘lda",
+  "panel.automatic": "Avtomatik qo‘llash",
+  "panel.automaticDescription": "Tizimga kirishda va har safar quvvatlagichni ulaganingiz yoki uzganingizda quyidagi moslikdan foydalanadi.",
+  "panel.mapping": "MOSLIK",
+  "panel.applyNow": "HOZIR QO‘LLASH",
+  "panel.system": "Tizim",
+  "panel.systemTooltip": "Tizim standarti — bu sozlamalarni boshqarishni to‘xtatish va ularni o‘z holicha qoldirish",
+  "panel.systemDefault": "Tizim standarti",
+  "profile.notConfigured": "sozlanmagan",
+  "profile.refreshUnavailable": "yangilanish chastotasi mavjud emas",
+  "profile.changesNothing": "hech narsani o‘zgartirmaydi",
+  "panel.powerProfile": "Quvvat profili",
+  "panel.refreshRate": "Yangilanish chastotasi",
+  "panel.noInternalDisplay": "ichki displey yo‘q",
+  "power.power-saver": "Tejamkor",
+  "power.balanced": "Muvozanatli",
+  "power.performance": "Unumdorlik"
+}

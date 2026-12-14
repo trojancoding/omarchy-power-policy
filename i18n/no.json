@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "På batteri",
+  "source.pluggedIn": "Tilkoblet",
+  "panel.manual": "Manuell",
+  "panel.automatic": "Bruk automatisk",
+  "panel.automaticDescription": "Bruker tilordningen nedenfor ved pålogging og hver gang du kobler laderen til eller fra.",
+  "panel.mapping": "TILORDNING",
+  "panel.applyNow": "BRUK NÅ",
+  "panel.system": "System",
+  "panel.systemTooltip": "Systemstandard — slutt å styre disse innstillingene og la dem være som de er",
+  "panel.systemDefault": "Systemstandard",
+  "profile.notConfigured": "ikke konfigurert",
+  "profile.refreshUnavailable": "oppdateringsfrekvens utilgjengelig",
+  "profile.changesNothing": "endrer ingenting",
+  "panel.powerProfile": "Strømprofil",
+  "panel.refreshRate": "Oppdateringsfrekvens",
+  "panel.noInternalDisplay": "ingen innebygd skjerm",
+  "power.power-saver": "Sparemodus",
+  "power.balanced": "Balansert",
+  "power.performance": "Ytelse"
+}

@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "On battery",
+  "source.pluggedIn": "Plugged in",
+  "panel.manual": "Manual",
+  "panel.automatic": "Apply automatically",
+  "panel.automaticDescription": "Uses the mapping below at sign-in and whenever you plug in or unplug.",
+  "panel.mapping": "MAPPING",
+  "panel.applyNow": "APPLY NOW",
+  "panel.system": "System",
+  "panel.systemTooltip": "System default — stop managing these settings and leave them as they are",
+  "panel.systemDefault": "System default",
+  "profile.notConfigured": "not configured",
+  "profile.refreshUnavailable": "refresh unavailable",
+  "profile.changesNothing": "changes nothing",
+  "panel.powerProfile": "Power profile",
+  "panel.refreshRate": "Refresh rate",
+  "panel.noInternalDisplay": "no internal display",
+  "power.power-saver": "Power-saver",
+  "power.balanced": "Balanced",
+  "power.performance": "Performance"
+}

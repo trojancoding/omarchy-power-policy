@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "На батерији",
+  "source.pluggedIn": "На струји",
+  "panel.manual": "Ручно",
+  "panel.automatic": "Примени аутоматски",
+  "panel.automaticDescription": "Користи доделу испод при пријављивању и сваки пут кад прикључите или искључите пуњач.",
+  "panel.mapping": "ДОДЕЛА",
+  "panel.applyNow": "ПРИМЕНИ САДА",
+  "panel.system": "Систем",
+  "panel.systemTooltip": "Подразумевано у систему — престани да управљаш овим подешавањима и остави их како јесу",
+  "panel.systemDefault": "Подразумевано у систему",
+  "profile.notConfigured": "није подешено",
+  "profile.refreshUnavailable": "брзина освежавања није доступна",
+  "profile.changesNothing": "ништа не мења",
+  "panel.powerProfile": "Профил напајања",
+  "panel.refreshRate": "Брзина освежавања",
+  "panel.noInternalDisplay": "нема уграђеног екрана",
+  "power.power-saver": "Штедња",
+  "power.balanced": "Балансирано",
+  "power.performance": "Перформансе"
+}

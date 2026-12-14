@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "روی باتری",
+  "source.pluggedIn": "متصل به برق",
+  "panel.manual": "دستی",
+  "panel.automatic": "اعمال خودکار",
+  "panel.automaticDescription": "هنگام ورود و هر بار که شارژر را وصل یا جدا می‌کنید، از نگاشت زیر استفاده می‌کند.",
+  "panel.mapping": "نگاشت",
+  "panel.applyNow": "اعمال فوری",
+  "panel.system": "سیستم",
+  "panel.systemTooltip": "پیش‌فرض سیستم — مدیریت این تنظیمات متوقف شود و همان‌طور که هستند بمانند",
+  "panel.systemDefault": "پیش‌فرض سیستم",
+  "profile.notConfigured": "پیکربندی نشده",
+  "profile.refreshUnavailable": "نرخ تازه‌سازی در دسترس نیست",
+  "profile.changesNothing": "چیزی را تغییر نمی‌دهد",
+  "panel.powerProfile": "پروفایل انرژی",
+  "panel.refreshRate": "نرخ تازه‌سازی",
+  "panel.noInternalDisplay": "بدون نمایشگر داخلی",
+  "power.power-saver": "صرفه‌جویی",
+  "power.balanced": "متعادل",
+  "power.performance": "عملکرد"
+}

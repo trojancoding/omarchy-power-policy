@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Na baterii",
+  "source.pluggedIn": "Na zasilaczu",
+  "panel.manual": "Ręczny",
+  "panel.automatic": "Stosuj automatycznie",
+  "panel.automaticDescription": "Używa poniższego przypisania przy logowaniu oraz za każdym razem, gdy podłączasz lub odłączasz zasilacz.",
+  "panel.mapping": "PRZYPISANIE",
+  "panel.applyNow": "ZASTOSUJ TERAZ",
+  "panel.system": "System",
+  "panel.systemTooltip": "Domyślne systemu — przestań zarządzać tymi ustawieniami i zostaw je bez zmian",
+  "panel.systemDefault": "Domyślne systemu",
+  "profile.notConfigured": "nieskonfigurowany",
+  "profile.refreshUnavailable": "częstotliwość niedostępna",
+  "profile.changesNothing": "niczego nie zmienia",
+  "panel.powerProfile": "Profil zasilania",
+  "panel.refreshRate": "Częstotliwość odświeżania",
+  "panel.noInternalDisplay": "brak wbudowanego ekranu",
+  "power.power-saver": "Oszczędny",
+  "power.balanced": "Wyważony",
+  "power.performance": "Wydajność"
+}

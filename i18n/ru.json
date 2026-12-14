@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "От батареи",
+  "source.pluggedIn": "От сети",
+  "panel.manual": "Вручную",
+  "panel.automatic": "Применять автоматически",
+  "panel.automaticDescription": "Использует сопоставление ниже при входе в систему и каждый раз, когда вы подключаете или отключаете зарядку.",
+  "panel.mapping": "СОПОСТАВЛЕНИЕ",
+  "panel.applyNow": "ПРИМЕНИТЬ СЕЙЧАС",
+  "panel.system": "Система",
+  "panel.systemTooltip": "Значения системы — перестать управлять этими параметрами и оставить их как есть",
+  "panel.systemDefault": "Значения системы",
+  "profile.notConfigured": "не настроен",
+  "profile.refreshUnavailable": "частота обновления недоступна",
+  "profile.changesNothing": "ничего не меняет",
+  "panel.powerProfile": "Профиль питания",
+  "panel.refreshRate": "Частота обновления",
+  "panel.noInternalDisplay": "нет встроенного дисплея",
+  "power.power-saver": "Экономичный",
+  "power.balanced": "Баланс",
+  "power.performance": "Мощность"
+}

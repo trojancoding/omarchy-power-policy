@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Με μπαταρία",
+  "source.pluggedIn": "Στο ρεύμα",
+  "panel.manual": "Χειροκίνητο",
+  "panel.automatic": "Αυτόματη εφαρμογή",
+  "panel.automaticDescription": "Χρησιμοποιεί την αντιστοίχιση παρακάτω κατά τη σύνδεση και κάθε φορά που συνδέετε ή αποσυνδέετε το τροφοδοτικό.",
+  "panel.mapping": "ΑΝΤΙΣΤΟΙΧΙΣΗ",
+  "panel.applyNow": "ΕΦΑΡΜΟΓΗ ΤΩΡΑ",
+  "panel.system": "Σύστημα",
+  "panel.systemTooltip": "Προεπιλογή συστήματος — διακοπή διαχείρισης αυτών των ρυθμίσεων, που μένουν ως έχουν",
+  "panel.systemDefault": "Προεπιλογή συστήματος",
+  "profile.notConfigured": "δεν έχει ρυθμιστεί",
+  "profile.refreshUnavailable": "ρυθμός ανανέωσης μη διαθέσιμος",
+  "profile.changesNothing": "δεν αλλάζει τίποτα",
+  "panel.powerProfile": "Προφίλ ισχύος",
+  "panel.refreshRate": "Ρυθμός ανανέωσης",
+  "panel.noInternalDisplay": "χωρίς ενσωματωμένη οθόνη",
+  "power.power-saver": "Οικονομία",
+  "power.balanced": "Ισορροπία",
+  "power.performance": "Επιδόσεις"
+}

@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Á rafhlöðu",
+  "source.pluggedIn": "Í sambandi",
+  "panel.manual": "Handvirkt",
+  "panel.automatic": "Beita sjálfkrafa",
+  "panel.automaticDescription": "Notar vörpunina hér fyrir neðan við innskráningu og í hvert sinn sem þú tengir eða aftengir hleðslutækið.",
+  "panel.mapping": "VÖRPUN",
+  "panel.applyNow": "BEITA NÚNA",
+  "panel.system": "Kerfi",
+  "panel.systemTooltip": "Sjálfgildi kerfis — hætta að stýra þessum stillingum og láta þær vera eins og þær eru",
+  "panel.systemDefault": "Sjálfgildi kerfis",
+  "profile.notConfigured": "ekki stillt",
+  "profile.refreshUnavailable": "endurnýjunartíðni ekki tiltæk",
+  "profile.changesNothing": "breytir engu",
+  "panel.powerProfile": "Orkusnið",
+  "panel.refreshRate": "Endurnýjunartíðni",
+  "panel.noInternalDisplay": "enginn innbyggður skjár",
+  "power.power-saver": "Sparnaður",
+  "power.balanced": "Jafnvægi",
+  "power.performance": "Afköst"
+}

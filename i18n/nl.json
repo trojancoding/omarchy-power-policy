@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Op batterij",
+  "source.pluggedIn": "Aangesloten",
+  "panel.manual": "Handmatig",
+  "panel.automatic": "Automatisch toepassen",
+  "panel.automaticDescription": "Gebruikt de koppeling hieronder bij het aanmelden en telkens als je de lader aansluit of loskoppelt.",
+  "panel.mapping": "KOPPELING",
+  "panel.applyNow": "NU TOEPASSEN",
+  "panel.system": "Systeem",
+  "panel.systemTooltip": "Systeemstandaard — stop met het beheren van deze instellingen en laat ze zoals ze zijn",
+  "panel.systemDefault": "Systeemstandaard",
+  "profile.notConfigured": "niet ingesteld",
+  "profile.refreshUnavailable": "verversingssnelheid niet beschikbaar",
+  "profile.changesNothing": "verandert niets",
+  "panel.powerProfile": "Energieprofiel",
+  "panel.refreshRate": "Verversingssnelheid",
+  "panel.noInternalDisplay": "geen ingebouwd scherm",
+  "power.power-saver": "Spaarstand",
+  "power.balanced": "Balans",
+  "power.performance": "Prestaties"
+}

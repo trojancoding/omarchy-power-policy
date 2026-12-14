@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "No baterijas",
+  "source.pluggedIn": "No tīkla",
+  "panel.manual": "Manuāli",
+  "panel.automatic": "Lietot automātiski",
+  "panel.automaticDescription": "Izmanto zemāk norādīto piesaisti, piesakoties un katru reizi, kad pievienojat vai atvienojat lādētāju.",
+  "panel.mapping": "PIESAISTE",
+  "panel.applyNow": "LIETOT TAGAD",
+  "panel.system": "Sistēma",
+  "panel.systemTooltip": "Sistēmas noklusējums — pārtraukt pārvaldīt šos iestatījumus un atstāt tos, kā ir",
+  "panel.systemDefault": "Sistēmas noklusējums",
+  "profile.notConfigured": "nav konfigurēts",
+  "profile.refreshUnavailable": "atsvaidzes ātrums nav pieejams",
+  "profile.changesNothing": "neko nemaina",
+  "panel.powerProfile": "Jaudas profils",
+  "panel.refreshRate": "Atsvaidzes ātrums",
+  "panel.noInternalDisplay": "nav iebūvētā ekrāna",
+  "power.power-saver": "Taupīšana",
+  "power.balanced": "Sabalansēts",
+  "power.performance": "Veiktspēja"
+}

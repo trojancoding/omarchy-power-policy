@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "På batteri",
+  "source.pluggedIn": "Tilsluttet",
+  "panel.manual": "Manuelt",
+  "panel.automatic": "Anvend automatisk",
+  "panel.automaticDescription": "Bruger tildelingen nedenfor ved login, og når du sætter strøm til eller fra.",
+  "panel.mapping": "TILDELING",
+  "panel.applyNow": "ANVEND NU",
+  "panel.system": "System",
+  "panel.systemTooltip": "Systemstandard — stop med at styre disse indstillinger, og lad dem være, som de er",
+  "panel.systemDefault": "Systemstandard",
+  "profile.notConfigured": "ikke konfigureret",
+  "profile.refreshUnavailable": "opdateringshastighed utilgængelig",
+  "profile.changesNothing": "ændrer intet",
+  "panel.powerProfile": "Strømprofil",
+  "panel.refreshRate": "Opdateringshastighed",
+  "panel.noInternalDisplay": "ingen indbygget skærm",
+  "power.power-saver": "Strømsparer",
+  "power.balanced": "Balanceret",
+  "power.performance": "Ydeevne"
+}

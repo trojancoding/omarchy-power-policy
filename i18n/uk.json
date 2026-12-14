@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Від батареї",
+  "source.pluggedIn": "Від мережі",
+  "panel.manual": "Ручний",
+  "panel.automatic": "Застосовувати автоматично",
+  "panel.automaticDescription": "Використовує зіставлення нижче під час входу та щоразу, коли ви під'єднуєте або від'єднуєте зарядний пристрій.",
+  "panel.mapping": "ЗІСТАВЛЕННЯ",
+  "panel.applyNow": "ЗАСТОСУВАТИ ЗАРАЗ",
+  "panel.system": "Система",
+  "panel.systemTooltip": "Системні значення — припинити керувати цими налаштуваннями й залишити їх як є",
+  "panel.systemDefault": "Системні значення",
+  "profile.notConfigured": "не налаштовано",
+  "profile.refreshUnavailable": "частота оновлення недоступна",
+  "profile.changesNothing": "нічого не змінює",
+  "panel.powerProfile": "Профіль живлення",
+  "panel.refreshRate": "Частота оновлення",
+  "panel.noInternalDisplay": "немає вбудованого дисплея",
+  "power.power-saver": "Ощадний",
+  "power.balanced": "Баланс",
+  "power.performance": "Потужність"
+}

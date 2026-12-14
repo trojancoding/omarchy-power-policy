@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Akkumulátorról",
+  "source.pluggedIn": "Hálózatról",
+  "panel.manual": "Kézi",
+  "panel.automatic": "Automatikus alkalmazás",
+  "panel.automaticDescription": "Bejelentkezéskor és a töltő minden csatlakoztatásakor vagy kihúzásakor az alábbi hozzárendelést használja.",
+  "panel.mapping": "HOZZÁRENDELÉS",
+  "panel.applyNow": "ALKALMAZÁS MOST",
+  "panel.system": "Rendszer",
+  "panel.systemTooltip": "Rendszer alapértelmezése — ezeket a beállításokat nem kezeli tovább, változatlanul hagyja",
+  "panel.systemDefault": "Rendszer alapértelmezése",
+  "profile.notConfigured": "nincs beállítva",
+  "profile.refreshUnavailable": "frissítési gyakoriság nem érhető el",
+  "profile.changesNothing": "nem változtat semmit",
+  "panel.powerProfile": "Energiaprofil",
+  "panel.refreshRate": "Frissítési gyakoriság",
+  "panel.noInternalDisplay": "nincs beépített kijelző",
+  "power.power-saver": "Takarékos",
+  "power.balanced": "Egyensúly",
+  "power.performance": "Teljes erő"
+}

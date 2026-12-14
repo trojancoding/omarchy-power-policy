@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "电池供电",
+  "source.pluggedIn": "已接通电源",
+  "panel.manual": "手动",
+  "panel.automatic": "自动应用",
+  "panel.automaticDescription": "登录时以及每次接通或断开电源时，使用下方的对应关系。",
+  "panel.mapping": "对应关系",
+  "panel.applyNow": "立即应用",
+  "panel.system": "系统",
+  "panel.systemTooltip": "系统默认 — 不再管理这些设置，保持原样",
+  "panel.systemDefault": "系统默认",
+  "profile.notConfigured": "未配置",
+  "profile.refreshUnavailable": "无法调整刷新率",
+  "profile.changesNothing": "不做任何更改",
+  "panel.powerProfile": "电源模式",
+  "panel.refreshRate": "刷新率",
+  "panel.noInternalDisplay": "无内置显示器",
+  "power.power-saver": "省电",
+  "power.balanced": "均衡",
+  "power.performance": "性能"
+}

@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Im Akkubetrieb",
+  "source.pluggedIn": "Am Netz",
+  "panel.manual": "Manuell",
+  "panel.automatic": "Automatisch anwenden",
+  "panel.automaticDescription": "Nutzt die Zuordnung unten bei der Anmeldung und jedes Mal, wenn du das Netzteil ein- oder aussteckst.",
+  "panel.mapping": "ZUORDNUNG",
+  "panel.applyNow": "JETZT ANWENDEN",
+  "panel.system": "System",
+  "panel.systemTooltip": "Systemstandard — diese Einstellungen nicht mehr verwalten und unverändert lassen",
+  "panel.systemDefault": "Systemstandard",
+  "profile.notConfigured": "nicht eingerichtet",
+  "profile.refreshUnavailable": "Bildwiederholrate nicht verfügbar",
+  "profile.changesNothing": "ändert nichts",
+  "panel.powerProfile": "Energieprofil",
+  "panel.refreshRate": "Bildwiederholrate",
+  "panel.noInternalDisplay": "kein interner Bildschirm",
+  "power.power-saver": "Sparmodus",
+  "power.balanced": "Ausgewogen",
+  "power.performance": "Leistung"
+}

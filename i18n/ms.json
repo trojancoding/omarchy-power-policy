@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Guna bateri",
+  "source.pluggedIn": "Guna elektrik",
+  "panel.manual": "Manual",
+  "panel.automatic": "Gunakan secara automatik",
+  "panel.automaticDescription": "Menggunakan pemetaan di bawah semasa log masuk dan setiap kali anda memasang atau mencabut pengecas.",
+  "panel.mapping": "PEMETAAN",
+  "panel.applyNow": "GUNAKAN SEKARANG",
+  "panel.system": "Sistem",
+  "panel.systemTooltip": "Lalai sistem — berhenti mengurus tetapan ini dan biarkan seperti sedia ada",
+  "panel.systemDefault": "Lalai sistem",
+  "profile.notConfigured": "tidak dikonfigurasi",
+  "profile.refreshUnavailable": "kadar segar semula tidak tersedia",
+  "profile.changesNothing": "tidak mengubah apa-apa",
+  "panel.powerProfile": "Profil kuasa",
+  "panel.refreshRate": "Kadar segar semula",
+  "panel.noInternalDisplay": "tiada paparan terbina dalam",
+  "power.power-saver": "Jimat kuasa",
+  "power.balanced": "Seimbang",
+  "power.performance": "Prestasi"
+}

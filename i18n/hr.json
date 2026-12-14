@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Na bateriji",
+  "source.pluggedIn": "Na struji",
+  "panel.manual": "Ručno",
+  "panel.automatic": "Primijeni automatski",
+  "panel.automaticDescription": "Koristi dodjelu u nastavku pri prijavi i svaki put kad priključite ili isključite punjač.",
+  "panel.mapping": "DODJELA",
+  "panel.applyNow": "PRIMIJENI SADA",
+  "panel.system": "Sustav",
+  "panel.systemTooltip": "Zadano u sustavu — prestani upravljati ovim postavkama i ostavi ih kakve jesu",
+  "panel.systemDefault": "Zadano u sustavu",
+  "profile.notConfigured": "nije postavljeno",
+  "profile.refreshUnavailable": "brzina osvježavanja nije dostupna",
+  "profile.changesNothing": "ništa ne mijenja",
+  "panel.powerProfile": "Profil napajanja",
+  "panel.refreshRate": "Brzina osvježavanja",
+  "panel.noInternalDisplay": "nema ugrađenog zaslona",
+  "power.power-saver": "Štednja",
+  "power.balanced": "Uravnotežen",
+  "power.performance": "Performanse"
+}

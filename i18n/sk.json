@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Z batérie",
+  "source.pluggedIn": "Zo siete",
+  "panel.manual": "Manuálne",
+  "panel.automatic": "Použiť automaticky",
+  "panel.automaticDescription": "Pri prihlásení a pri každom pripojení alebo odpojení nabíjačky použije priradenie nižšie.",
+  "panel.mapping": "PRIRADENIE",
+  "panel.applyNow": "POUŽIŤ TERAZ",
+  "panel.system": "Systém",
+  "panel.systemTooltip": "Predvolené nastavenie systému — prestať spravovať tieto nastavenia a ponechať ich bez zmeny",
+  "panel.systemDefault": "Predvolené nastavenie systému",
+  "profile.notConfigured": "nenastavené",
+  "profile.refreshUnavailable": "obnovovacia frekvencia nedostupná",
+  "profile.changesNothing": "nič nemení",
+  "panel.powerProfile": "Profil napájania",
+  "panel.refreshRate": "Obnovovacia frekvencia",
+  "panel.noInternalDisplay": "žiadny vstavaný displej",
+  "power.power-saver": "Úsporný",
+  "power.balanced": "Vyvážený",
+  "power.performance": "Výkonný"
+}

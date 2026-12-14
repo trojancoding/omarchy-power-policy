@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Đang dùng pin",
+  "source.pluggedIn": "Đang cắm sạc",
+  "panel.manual": "Thủ công",
+  "panel.automatic": "Tự động áp dụng",
+  "panel.automaticDescription": "Dùng cách gán bên dưới khi đăng nhập và mỗi khi bạn cắm hoặc rút sạc.",
+  "panel.mapping": "CÁCH GÁN",
+  "panel.applyNow": "ÁP DỤNG NGAY",
+  "panel.system": "Hệ thống",
+  "panel.systemTooltip": "Mặc định hệ thống — ngừng quản lý các cài đặt này và giữ nguyên chúng",
+  "panel.systemDefault": "Mặc định hệ thống",
+  "profile.notConfigured": "chưa cấu hình",
+  "profile.refreshUnavailable": "không đổi được tần số quét",
+  "profile.changesNothing": "không thay đổi gì",
+  "panel.powerProfile": "Chế độ nguồn",
+  "panel.refreshRate": "Tần số quét",
+  "panel.noInternalDisplay": "không có màn hình tích hợp",
+  "power.power-saver": "Tiết kiệm",
+  "power.balanced": "Cân bằng",
+  "power.performance": "Hiệu năng"
+}

@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Con batería",
+  "source.pluggedIn": "Conectado",
+  "panel.manual": "Manual",
+  "panel.automatic": "Aplicar automáticamente",
+  "panel.automaticDescription": "Usa la asignación de abajo al iniciar sesión y cada vez que conectas o desconectas el cargador.",
+  "panel.mapping": "ASIGNACIÓN",
+  "panel.applyNow": "APLICAR AHORA",
+  "panel.system": "Sistema",
+  "panel.systemTooltip": "Predeterminado del sistema — dejar de administrar estos ajustes y dejarlos como están",
+  "panel.systemDefault": "Predeterminado del sistema",
+  "profile.notConfigured": "sin configurar",
+  "profile.refreshUnavailable": "frecuencia no disponible",
+  "profile.changesNothing": "no cambia nada",
+  "panel.powerProfile": "Perfil de energía",
+  "panel.refreshRate": "Frecuencia de actualización",
+  "panel.noInternalDisplay": "sin pantalla integrada",
+  "power.power-saver": "Ahorro",
+  "power.balanced": "Equilibrado",
+  "power.performance": "Rendimiento"
+}

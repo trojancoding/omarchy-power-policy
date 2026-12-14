@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "மின்கலத்தில்",
+  "source.pluggedIn": "மின்னிணைப்பில்",
+  "panel.manual": "கைமுறை",
+  "panel.automatic": "தானாகப் பயன்படுத்து",
+  "panel.automaticDescription": "உள்நுழையும்போதும், சார்ஜரை இணைக்கும்போதோ அகற்றும்போதோ கீழே உள்ள பொருத்தத்தைப் பயன்படுத்தும்.",
+  "panel.mapping": "பொருத்தம்",
+  "panel.applyNow": "இப்போது பயன்படுத்து",
+  "panel.system": "கணினி",
+  "panel.systemTooltip": "கணினி இயல்புநிலை — இந்த அமைப்புகளை நிர்வகிப்பதை நிறுத்தி அவற்றை அப்படியே விடு",
+  "panel.systemDefault": "கணினி இயல்புநிலை",
+  "profile.notConfigured": "உள்ளமைக்கப்படவில்லை",
+  "profile.refreshUnavailable": "புதுப்பிப்பு வீதம் கிடைக்கவில்லை",
+  "profile.changesNothing": "எதையும் மாற்றாது",
+  "panel.powerProfile": "மின் சுயவிவரம்",
+  "panel.refreshRate": "புதுப்பிப்பு வீதம்",
+  "panel.noInternalDisplay": "உள்ளமைந்த திரை இல்லை",
+  "power.power-saver": "சேமிப்பு",
+  "power.balanced": "சமநிலை",
+  "power.performance": "செயல்திறன்"
+}

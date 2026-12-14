@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "A usar bateria",
+  "source.pluggedIn": "Na corrente",
+  "panel.manual": "Manual",
+  "panel.automatic": "Aplicar automaticamente",
+  "panel.automaticDescription": "Usa a associação abaixo ao iniciar sessão e sempre que liga ou desliga o carregador.",
+  "panel.mapping": "ASSOCIAÇÃO",
+  "panel.applyNow": "APLICAR AGORA",
+  "panel.system": "Sistema",
+  "panel.systemTooltip": "Predefinição do sistema — deixar de gerir estas definições e mantê-las como estão",
+  "panel.systemDefault": "Predefinição do sistema",
+  "profile.notConfigured": "não configurado",
+  "profile.refreshUnavailable": "taxa de atualização indisponível",
+  "profile.changesNothing": "não altera nada",
+  "panel.powerProfile": "Perfil de energia",
+  "panel.refreshRate": "Taxa de atualização",
+  "panel.noInternalDisplay": "sem ecrã incorporado",
+  "power.power-saver": "Poupança",
+  "power.balanced": "Equilibrado",
+  "power.performance": "Desempenho"
+}

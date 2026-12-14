@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Sur batterie",
+  "source.pluggedIn": "Sur secteur",
+  "panel.manual": "Manuel",
+  "panel.automatic": "Appliquer automatiquement",
+  "panel.automaticDescription": "Utilise l'association ci-dessous à la connexion et chaque fois que vous branchez ou débranchez l'alimentation.",
+  "panel.mapping": "ASSOCIATION",
+  "panel.applyNow": "APPLIQUER MAINTENANT",
+  "panel.system": "Système",
+  "panel.systemTooltip": "Réglage du système — ne plus gérer ces paramètres et les laisser tels quels",
+  "panel.systemDefault": "Réglage du système",
+  "profile.notConfigured": "non configuré",
+  "profile.refreshUnavailable": "fréquence indisponible",
+  "profile.changesNothing": "ne change rien",
+  "panel.powerProfile": "Profil d'alimentation",
+  "panel.refreshRate": "Taux de rafraîchissement",
+  "panel.noInternalDisplay": "pas d'écran intégré",
+  "power.power-saver": "Économie",
+  "power.balanced": "Équilibré",
+  "power.performance": "Performance"
+}

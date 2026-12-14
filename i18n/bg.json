@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "На батерия",
+  "source.pluggedIn": "От мрежата",
+  "panel.manual": "Ръчно",
+  "panel.automatic": "Автоматично прилагане",
+  "panel.automaticDescription": "Използва съответствието по-долу при вход и всеки път, когато включите или изключите зарядното.",
+  "panel.mapping": "СЪОТВЕТСТВИЕ",
+  "panel.applyNow": "ПРИЛОЖИ СЕГА",
+  "panel.system": "Система",
+  "panel.systemTooltip": "Системни стойности — спри да управляваш тези настройки и ги остави както са",
+  "panel.systemDefault": "Системни стойности",
+  "profile.notConfigured": "не е настроен",
+  "profile.refreshUnavailable": "честотата на опресняване е недостъпна",
+  "profile.changesNothing": "не променя нищо",
+  "panel.powerProfile": "Профил на захранване",
+  "panel.refreshRate": "Честота на опресняване",
+  "panel.noInternalDisplay": "няма вграден дисплей",
+  "power.power-saver": "Икономичен",
+  "power.balanced": "Балансиран",
+  "power.performance": "Максимален"
+}

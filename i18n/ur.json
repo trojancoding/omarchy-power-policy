@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "بیٹری پر",
+  "source.pluggedIn": "چارجر سے منسلک",
+  "panel.manual": "دستی",
+  "panel.automatic": "خودکار طور پر لاگو کریں",
+  "panel.automaticDescription": "سائن ان پر اور جب بھی آپ چارجر لگائیں یا نکالیں، نیچے دی گئی میپنگ استعمال کرتا ہے۔",
+  "panel.mapping": "میپنگ",
+  "panel.applyNow": "ابھی لاگو کریں",
+  "panel.system": "سسٹم",
+  "panel.systemTooltip": "سسٹم ڈیفالٹ — ان ترتیبات کا انتظام بند کریں اور انہیں جیسا ہے ویسا چھوڑ دیں",
+  "panel.systemDefault": "سسٹم ڈیفالٹ",
+  "profile.notConfigured": "کنفیگر نہیں",
+  "profile.refreshUnavailable": "ریفریش ریٹ دستیاب نہیں",
+  "profile.changesNothing": "کچھ نہیں بدلتا",
+  "panel.powerProfile": "پاور پروفائل",
+  "panel.refreshRate": "ریفریش ریٹ",
+  "panel.noInternalDisplay": "کوئی بلٹ ان ڈسپلے نہیں",
+  "power.power-saver": "پاور سیور",
+  "power.balanced": "متوازن",
+  "power.performance": "کارکردگی"
+}

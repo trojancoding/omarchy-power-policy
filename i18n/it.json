@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "A batteria",
+  "source.pluggedIn": "Alla corrente",
+  "panel.manual": "Manuale",
+  "panel.automatic": "Applica automaticamente",
+  "panel.automaticDescription": "Usa l'associazione qui sotto all'accesso e ogni volta che colleghi o scolleghi il caricatore.",
+  "panel.mapping": "ASSOCIAZIONE",
+  "panel.applyNow": "APPLICA ORA",
+  "panel.system": "Sistema",
+  "panel.systemTooltip": "Predefinito di sistema — smetti di gestire queste impostazioni e lasciale come sono",
+  "panel.systemDefault": "Predefinito di sistema",
+  "profile.notConfigured": "non configurato",
+  "profile.refreshUnavailable": "frequenza non disponibile",
+  "profile.changesNothing": "non cambia nulla",
+  "panel.powerProfile": "Profilo energetico",
+  "panel.refreshRate": "Frequenza di aggiornamento",
+  "panel.noInternalDisplay": "nessuno schermo integrato",
+  "power.power-saver": "Risparmio",
+  "power.balanced": "Bilanciato",
+  "power.performance": "Prestazioni"
+}

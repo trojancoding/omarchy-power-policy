@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "배터리 사용 중",
+  "source.pluggedIn": "전원 연결됨",
+  "panel.manual": "수동",
+  "panel.automatic": "자동 적용",
+  "panel.automaticDescription": "로그인할 때와 전원을 연결하거나 분리할 때마다 아래 연결 설정을 사용합니다.",
+  "panel.mapping": "연결 설정",
+  "panel.applyNow": "지금 적용",
+  "panel.system": "시스템",
+  "panel.systemTooltip": "시스템 기본값 — 이 설정을 더 이상 관리하지 않고 그대로 둡니다",
+  "panel.systemDefault": "시스템 기본값",
+  "profile.notConfigured": "설정되지 않음",
+  "profile.refreshUnavailable": "주사율 사용 불가",
+  "profile.changesNothing": "변경 없음",
+  "panel.powerProfile": "전원 프로필",
+  "panel.refreshRate": "주사율",
+  "panel.noInternalDisplay": "내장 디스플레이 없음",
+  "power.power-saver": "절전",
+  "power.balanced": "균형",
+  "power.performance": "성능"
+}

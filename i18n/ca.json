@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Amb bateria",
+  "source.pluggedIn": "Connectat",
+  "panel.manual": "Manual",
+  "panel.automatic": "Aplica automàticament",
+  "panel.automaticDescription": "Fa servir l'assignació de sota en iniciar la sessió i cada cop que connectes o desconnectes el carregador.",
+  "panel.mapping": "ASSIGNACIÓ",
+  "panel.applyNow": "APLICA ARA",
+  "panel.system": "Sistema",
+  "panel.systemTooltip": "Predeterminat del sistema — deixa de gestionar aquests paràmetres i deixa'ls com estan",
+  "panel.systemDefault": "Predeterminat del sistema",
+  "profile.notConfigured": "sense configurar",
+  "profile.refreshUnavailable": "freqüència no disponible",
+  "profile.changesNothing": "no canvia res",
+  "panel.powerProfile": "Perfil d'energia",
+  "panel.refreshRate": "Freqüència de refresc",
+  "panel.noInternalDisplay": "sense pantalla integrada",
+  "power.power-saver": "Estalvi",
+  "power.balanced": "Equilibrat",
+  "power.performance": "Rendiment"
+}

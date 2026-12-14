@@ -1,0 +1,21 @@
+{
+  "source.onBattery": "Pilde",
+  "source.pluggedIn": "Prizde",
+  "panel.manual": "Manuel",
+  "panel.automatic": "Otomatik uygula",
+  "panel.automaticDescription": "Oturum açarken ve şarj aletini her takıp çıkardığınızda aşağıdaki eşlemeyi kullanır.",
+  "panel.mapping": "EŞLEME",
+  "panel.applyNow": "ŞİMDİ UYGULA",
+  "panel.system": "Sistem",
+  "panel.systemTooltip": "Sistem varsayılanı — bu ayarları yönetmeyi bırak ve olduğu gibi bırak",
+  "panel.systemDefault": "Sistem varsayılanı",
+  "profile.notConfigured": "yapılandırılmadı",
+  "profile.refreshUnavailable": "yenileme hızı kullanılamıyor",
+  "profile.changesNothing": "hiçbir şeyi değiştirmez",
+  "panel.powerProfile": "Güç profili",
+  "panel.refreshRate": "Yenileme hızı",
+  "panel.noInternalDisplay": "dahili ekran yok",
+  "power.power-saver": "Tasarruf",
+  "power.balanced": "Dengeli",
+  "power.performance": "Performans"
+}
