@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "nessuno schermo integrato",
   "power.power-saver": "Risparmio",
   "power.balanced": "Bilanciato",
-  "power.performance": "Prestazioni"
+  "power.performance": "Prestazioni",
+  "panel.settings": "Impostazioni",
+  "settings.back": "Indietro",
+  "settings.onBattery": "A BATTERIA",
+  "settings.pluggedIn": "ALLA CORRENTE",
+  "settings.dontChange": "Non modificare",
+  "refresh.highest": "La più alta",
+  "refresh.custom": "Manuale…",
+  "refresh.typeRate": "Frequenza di aggiornamento in Hz",
+  "refresh.customClosest": "Il tuo schermo non può mostrare esattamente %1, quindi viene usata la frequenza più vicina che offre: al momento %2. Il calcolo viene ripetuto ogni volta che si applica, in base alla risoluzione attuale dello schermo.",
+  "refresh.customExact": "Il tuo schermo offre %1, quindi viene usata così com'è. Con un'altra risoluzione, viene usata la frequenza più vicina disponibile in quella risoluzione.",
+  "refresh.customLater": "Quando si applica, lo schermo usa la frequenza che offre più vicina a %1."
 }

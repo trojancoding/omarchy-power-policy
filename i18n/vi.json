@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "không có màn hình tích hợp",
   "power.power-saver": "Tiết kiệm",
   "power.balanced": "Cân bằng",
-  "power.performance": "Hiệu năng"
+  "power.performance": "Hiệu năng",
+  "panel.settings": "Cài đặt",
+  "settings.back": "Quay lại",
+  "settings.onBattery": "ĐANG DÙNG PIN",
+  "settings.pluggedIn": "ĐANG CẮM SẠC",
+  "settings.dontChange": "Không thay đổi",
+  "refresh.highest": "Cao nhất",
+  "refresh.custom": "Tùy chỉnh…",
+  "refresh.typeRate": "Tần số quét (Hz)",
+  "refresh.customClosest": "Màn hình của bạn không thể hiển thị chính xác %1, nên tần số gần nhất mà màn hình hỗ trợ sẽ được dùng: hiện là %2. Giá trị này được tính lại mỗi khi áp dụng, theo độ phân giải hiện tại của màn hình.",
+  "refresh.customExact": "Màn hình của bạn hỗ trợ %1, nên giá trị này được dùng nguyên vẹn. Ở độ phân giải khác, tần số gần nhất được hỗ trợ ở đó sẽ được dùng.",
+  "refresh.customLater": "Khi áp dụng, màn hình dùng tần số được hỗ trợ gần với %1 nhất."
 }

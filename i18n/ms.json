@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "tiada paparan terbina dalam",
   "power.power-saver": "Jimat kuasa",
   "power.balanced": "Seimbang",
-  "power.performance": "Prestasi"
+  "power.performance": "Prestasi",
+  "panel.settings": "Tetapan",
+  "settings.back": "Kembali",
+  "settings.onBattery": "GUNA BATERI",
+  "settings.pluggedIn": "GUNA ELEKTRIK",
+  "settings.dontChange": "Jangan ubah",
+  "refresh.highest": "Tertinggi",
+  "refresh.custom": "Tersuai…",
+  "refresh.typeRate": "Kadar segar semula dalam Hz",
+  "refresh.customClosest": "Skrin anda tidak dapat memaparkan tepat %1, jadi kadar terdekat yang ditawarkannya digunakan: %2 sekarang. Ini dikira semula setiap kali ia digunakan, mengikut resolusi semasa skrin.",
+  "refresh.customExact": "Skrin anda menawarkan %1, jadi kadar itu digunakan seadanya. Pada resolusi lain, kadar terdekat yang ditawarkan di situ digunakan.",
+  "refresh.customLater": "Apabila digunakan, skrin menggunakan kadar yang ditawarkannya yang paling hampir dengan %1."
 }

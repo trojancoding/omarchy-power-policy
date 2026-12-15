@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "pas d'écran intégré",
   "power.power-saver": "Économie",
   "power.balanced": "Équilibré",
-  "power.performance": "Performance"
+  "power.performance": "Performance",
+  "panel.settings": "Paramètres",
+  "settings.back": "Retour",
+  "settings.onBattery": "SUR BATTERIE",
+  "settings.pluggedIn": "SUR SECTEUR",
+  "settings.dontChange": "Ne pas modifier",
+  "refresh.highest": "Le plus élevé",
+  "refresh.custom": "Manuel…",
+  "refresh.typeRate": "Taux de rafraîchissement en Hz",
+  "refresh.customClosest": "Votre écran ne peut pas afficher exactement %1, donc le taux le plus proche qu'il propose est utilisé, soit %2 actuellement. Ce calcul est refait à chaque application, selon la résolution actuelle de l'écran.",
+  "refresh.customExact": "Votre écran propose %1, ce taux est donc utilisé tel quel. Dans une autre résolution, c'est le taux le plus proche proposé dans celle-ci qui est utilisé.",
+  "refresh.customLater": "Au moment de l'application, l'écran utilise le taux qu'il propose le plus proche de %1."
 }

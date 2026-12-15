@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "내장 디스플레이 없음",
   "power.power-saver": "절전",
   "power.balanced": "균형",
-  "power.performance": "성능"
+  "power.performance": "성능",
+  "panel.settings": "설정",
+  "settings.back": "뒤로",
+  "settings.onBattery": "배터리 사용 중",
+  "settings.pluggedIn": "전원 연결됨",
+  "settings.dontChange": "변경 안 함",
+  "refresh.highest": "최고",
+  "refresh.custom": "사용자 지정…",
+  "refresh.typeRate": "주사율(Hz)",
+  "refresh.customClosest": "화면이 %1 주사율을 정확히 지원하지 않아 지원하는 가장 가까운 주사율을 사용합니다(현재 %2). 적용될 때마다 화면의 현재 해상도를 기준으로 다시 계산합니다.",
+  "refresh.customExact": "화면이 %1 주사율을 지원하므로 그대로 사용합니다. 다른 해상도에서는 해당 해상도에서 지원하는 가장 가까운 주사율을 사용합니다.",
+  "refresh.customLater": "적용될 때 화면은 지원하는 주사율 중 %1에 가장 가까운 주사율을 사용합니다."
 }

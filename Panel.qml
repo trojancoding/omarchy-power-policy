@@ -79,9 +79,24 @@ Panel {
   }
 
   PolicyText { id: strings }
+  readonly property var policyText: strings
 
-  // Index of the chip the keyboard cursor sits on; -1 means no cursor yet.
+  // The settings page replaces the body; the panel always opens on the main
+  // view.
+  property bool showingSettings: false
+
+  // The keyboard cursor walks `cursorTargets`: the hero button, then the
+  // Apply-now chips or the settings controls. -1 means no cursor yet.
   property int cursorIndex: -1
+  readonly property var cursorTargets: {
+    if (root.showingSettings) return ["back"].concat(settingsView.cursorKeys)
+    var out = ["settings"]
+    for (let i = 0; i < root.options.length; i++) out.push("chip:" + i)
+    return out
+  }
+  readonly property string cursorKey: root.cursorIndex >= 0 && root.cursorIndex < root.cursorTargets.length
+    ? root.cursorTargets[root.cursorIndex] : ""
+  readonly property int chipCursor: root.cursorKey.indexOf("chip:") === 0 ? Number(root.cursorKey.slice(5)) : -1
 
   function shorten(name) {
     return name.length > 14 ? name.slice(0, 13) + "…" : name
@@ -125,17 +140,36 @@ Panel {
   }
 
   function moveCursor(delta) {
-    if (root.options.length === 0) return
     if (root.cursorIndex < 0) {
-      root.cursorIndex = Math.max(0, root.selectedIndex())
+      root.cursorIndex = root.showingSettings ? 1 : Math.max(1, root.selectedIndex() + 1)
       return
     }
-    root.cursorIndex = Math.max(0, Math.min(root.options.length - 1, root.cursorIndex + delta))
+    root.cursorIndex = Math.max(0, Math.min(root.cursorTargets.length - 1, root.cursorIndex + delta))
   }
 
   function activateCursor() {
-    if (root.cursorIndex < 0 || root.cursorIndex >= root.options.length) return
-    root.select(root.options[root.cursorIndex].value)
+    var key = root.cursorKey
+    if (key === "settings") root.openSettings()
+    else if (key === "back") root.closeSettings()
+    else if (root.chipCursor >= 0) root.select(root.options[root.chipCursor].value)
+    else if (key !== "") settingsView.activate(key)
+  }
+
+  function setCursor(key) {
+    var index = root.cursorTargets.indexOf(key)
+    if (index >= 0) root.cursorIndex = index
+  }
+
+  function openSettings() {
+    root.showingSettings = true
+    root.cursorIndex = 1
+  }
+
+  function closeSettings() {
+    settingsView.reset()
+    root.showingSettings = false
+    root.cursorIndex = 0
+    keyCatcher.forceActiveFocus()
   }
 
   function select(id) { if (root.client) root.client.useProfile(id) }
@@ -148,9 +182,14 @@ Panel {
   }
 
   onOpenedChanged: {
-    if (!root.opened) return
+    if (!root.opened) {
+      settingsView.reset()
+      root.showingSettings = false
+      return
+    }
     if (root.client) root.client.refresh()
-    root.cursorIndex = root.selectedIndex()
+    var selected = root.selectedIndex()
+    root.cursorIndex = selected >= 0 ? selected + 1 : -1
   }
 
   // Automatic switches arrive through the service, but a power profile or
@@ -177,7 +216,13 @@ Panel {
       anchors.fill: parent
       onCloseRequested: root.close()
       onTabRequested: function(direction) { root.switchPanel(direction) }
-      onMoveRequested: function(dx, dy) { root.moveCursor(dx !== 0 ? dx : dy) }
+      // A dropdown or the rate field keeps the keys while it is in use.
+      blocked: root.showingSettings && settingsView.capturing
+      onMoveRequested: function(dx, dy) {
+        // The settings page has nothing sideways, so Left/h goes back.
+        if (root.showingSettings && dx < 0) root.closeSettings()
+        else root.moveCursor(dx !== 0 ? dx : dy)
+      }
       onActivateRequested: root.activateCursor()
 
       Column {
@@ -198,12 +243,17 @@ Panel {
           readonly property bool onBattery: root.onBattery
           readonly property color foreground: root.foreground
           readonly property string fontFamily: root.fontFamily
+          readonly property bool showingSettings: root.showingSettings
+          readonly property bool buttonHasCursor: root.cursorKey === "settings" || root.cursorKey === "back"
+          readonly property string buttonTooltip: root.showingSettings ? strings.t("settings.back") : strings.t("panel.settings")
+          function buttonClicked() { root.showingSettings ? root.closeSettings() : root.openSettings() }
+          function buttonHovered() { root.setCursor(root.showingSettings ? "back" : "settings") }
 
           PanelHero {
             id: hero
-            title: "Power Policy"
+            title: root.showingSettings ? strings.t("panel.settings") : "Power Policy"
             meta: root.heroMeta
-            detail: root.automaticApply ? "" : strings.t("panel.manual")
+            detail: root.automaticApply || root.showingSettings ? "" : strings.t("panel.manual")
             foreground: root.foreground
             fontFamily: root.fontFamily
 
@@ -216,104 +266,142 @@ Panel {
                 font.pixelSize: Style.font.display
               }
             }
+
+            trailingControl: Component {
+              PanelActionButton {
+                iconText: header.showingSettings ? (Commons.I18n.rightToLeft ? "→" : "←") : "󰒓"
+                tooltipText: header.buttonTooltip
+                hasCursor: header.buttonHasCursor
+                foreground: header.foreground
+                fontFamily: header.fontFamily
+                onClicked: header.buttonClicked()
+                onHovered: function(isHovered) { if (isHovered) header.buttonHovered() }
+              }
+            }
           }
         }
 
-        // ---------- The automatic switch, explicitly labelled ----------
-        PanelSeparator { foreground: root.foreground }
+        // ---------- Settings: each power source's profile and rate ----------
+        PanelSeparator {
+          visible: root.showingSettings
+          foreground: root.foreground
+        }
 
-        Toggle {
-          width: parent.width
-          label: strings.t("panel.automatic")
-          description: strings.t("panel.automaticDescription")
-          checked: root.automaticApply
+        SettingsView {
+          id: settingsView
+          visible: root.showingSettings
+          info: root.info
+          strings: root.policyText
+          client: root.client
+          cursorKey: root.showingSettings ? root.cursorKey : ""
           foreground: root.foreground
           fontFamily: root.fontFamily
-          onClicked: root.toggleAutomatic()
+          onReleased: keyCatcher.forceActiveFocus()
+          onHoveredTarget: function(key) { root.setCursor(key) }
         }
 
-        // ---------- The mapping: the thing this plugin is ----------
-        PanelSeparator { foreground: root.foreground }
-
+        // ---------- Main view: the switch, the mapping, Apply now, what is in effect ----------
         Column {
           width: parent.width
-          spacing: Style.space(4)
+          visible: !root.showingSettings
+          spacing: Style.space(14)
 
-          PanelSectionHeader {
-            text: strings.t("panel.mapping")
+          // ---------- The automatic switch, explicitly labelled ----------
+          PanelSeparator { foreground: root.foreground }
+
+          Toggle {
+            width: parent.width
+            label: strings.t("panel.automatic")
+            description: strings.t("panel.automaticDescription")
+            checked: root.automaticApply
             foreground: root.foreground
             fontFamily: root.fontFamily
+            onClicked: root.toggleAutomatic()
           }
 
-          MappingRow {
-            foreground: root.foreground
-            fontFamily: root.fontFamily
-            icon: "󰁹"
-            title: root.profileById(root.mappings.onBattery)
-              ? strings.profileName(root.profileById(root.mappings.onBattery)) : strings.powerSource(true)
-            detail: root.profileSummary(root.profileById(root.mappings.onBattery))
-            current: root.onBattery
+          // ---------- The mapping: the thing this plugin is ----------
+          PanelSeparator { foreground: root.foreground }
+
+          Column {
+            width: parent.width
+            spacing: Style.space(4)
+
+            PanelSectionHeader {
+              text: strings.t("panel.mapping")
+              foreground: root.foreground
+              fontFamily: root.fontFamily
+            }
+
+            MappingRow {
+              foreground: root.foreground
+              fontFamily: root.fontFamily
+              icon: "󰁹"
+              title: root.profileById(root.mappings.onBattery)
+                ? strings.profileName(root.profileById(root.mappings.onBattery)) : strings.powerSource(true)
+              detail: root.profileSummary(root.profileById(root.mappings.onBattery))
+              current: root.onBattery
+            }
+
+            MappingRow {
+              foreground: root.foreground
+              fontFamily: root.fontFamily
+              icon: "󰚥"
+              title: root.profileById(root.mappings.pluggedIn)
+                ? strings.profileName(root.profileById(root.mappings.pluggedIn)) : strings.powerSource(false)
+              detail: root.profileSummary(root.profileById(root.mappings.pluggedIn))
+              current: !root.onBattery
+            }
           }
 
-          MappingRow {
-            foreground: root.foreground
-            fontFamily: root.fontFamily
-            icon: "󰚥"
-            title: root.profileById(root.mappings.pluggedIn)
-              ? strings.profileName(root.profileById(root.mappings.pluggedIn)) : strings.powerSource(false)
-            detail: root.profileSummary(root.profileById(root.mappings.pluggedIn))
-            current: !root.onBattery
-          }
-        }
+          // ---------- Apply now, kept separate from the mapping ----------
+          PanelSeparator { foreground: root.foreground }
 
-        // ---------- Apply now, kept separate from the mapping ----------
-        PanelSeparator { foreground: root.foreground }
+          Column {
+            width: parent.width
+            spacing: Style.space(10)
 
-        Column {
-          width: parent.width
-          spacing: Style.space(10)
+            PanelSectionHeader {
+              text: strings.t("panel.applyNow")
+              foreground: root.foreground
+              fontFamily: root.fontFamily
+            }
 
-          PanelSectionHeader {
-            text: strings.t("panel.applyNow")
-            foreground: root.foreground
-            fontFamily: root.fontFamily
-          }
-
-          ButtonGroup {
-            options: root.options
-            value: root.activeId
-            cursorIndex: root.cursorIndex
-            foreground: root.foreground
-            fontFamily: root.fontFamily
-            fontSize: Style.font.bodySmall
-            // The panel's key catcher owns the cursor, so the group is not a
-            // Tab stop of its own.
-            focusable: false
-            onChanged: function(value) { root.select(value) }
-            onHovered: function(index, isHovered) { if (isHovered) root.cursorIndex = index }
-          }
-        }
-
-        // ---------- What is actually in effect ----------
-        PanelSeparator { foreground: root.foreground }
-
-        Column {
-          width: parent.width
-          spacing: Style.space(2)
-
-          StatusRow {
-            foreground: root.foreground
-            fontFamily: root.fontFamily
-            label: strings.t("panel.powerProfile")
-            value: root.actual.powerProfile ? strings.powerProfile(root.actual.powerProfile) : "—"
+            ButtonGroup {
+              options: root.options
+              value: root.activeId
+              cursorIndex: root.chipCursor
+              foreground: root.foreground
+              fontFamily: root.fontFamily
+              fontSize: Style.font.bodySmall
+              // The panel's key catcher owns the cursor, so the group is not a
+              // Tab stop of its own.
+              focusable: false
+              onChanged: function(value) { root.select(value) }
+              onHovered: function(index, isHovered) { if (isHovered) root.cursorIndex = index + 1 }
+            }
           }
 
-          StatusRow {
-            foreground: root.foreground
-            fontFamily: root.fontFamily
-            label: strings.t("panel.refreshRate")
-            value: root.refreshSupported ? strings.hz(root.actual.refreshHz) : strings.t("panel.noInternalDisplay")
-            dimmed: !root.refreshSupported
+          // ---------- What is actually in effect ----------
+          PanelSeparator { foreground: root.foreground }
+
+          Column {
+            width: parent.width
+            spacing: Style.space(2)
+
+            StatusRow {
+              foreground: root.foreground
+              fontFamily: root.fontFamily
+              label: strings.t("panel.powerProfile")
+              value: root.actual.powerProfile ? strings.powerProfile(root.actual.powerProfile) : "—"
+            }
+
+            StatusRow {
+              foreground: root.foreground
+              fontFamily: root.fontFamily
+              label: strings.t("panel.refreshRate")
+              value: root.refreshSupported ? strings.hz(root.actual.refreshHz) : strings.t("panel.noInternalDisplay")
+              dimmed: !root.refreshSupported
+            }
           }
         }
 

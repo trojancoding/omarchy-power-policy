@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "ichki displey yo‘q",
   "power.power-saver": "Tejamkor",
   "power.balanced": "Muvozanatli",
-  "power.performance": "Unumdorlik"
+  "power.performance": "Unumdorlik",
+  "panel.settings": "Sozlamalar",
+  "settings.back": "Orqaga",
+  "settings.onBattery": "BATAREYADA",
+  "settings.pluggedIn": "TARMOQDA",
+  "settings.dontChange": "O‘zgartirilmasin",
+  "refresh.highest": "Eng yuqori",
+  "refresh.custom": "Maxsus…",
+  "refresh.typeRate": "Yangilanish chastotasi (Hz)",
+  "refresh.customClosest": "Ekraningiz aynan %1 chastotani ko‘rsata olmaydi, shuning uchun u taklif qiladigan eng yaqin chastota ishlatiladi: hozir %2. Bu har safar qo‘llanganda ekranning joriy ruxsatiga qarab qayta hisoblanadi.",
+  "refresh.customExact": "Ekraningiz %1 chastotani taklif qiladi, shuning uchun u o‘zgarishsiz ishlatiladi. Boshqa ruxsatda o‘sha yerda taklif qilinadigan eng yaqin chastota ishlatiladi.",
+  "refresh.customLater": "Qo‘llanganda ekran o‘zi taklif qiladigan chastotalardan %1 ga eng yaqinini ishlatadi."
 }

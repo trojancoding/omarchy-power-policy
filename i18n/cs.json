@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "žádný vestavěný displej",
   "power.power-saver": "Úsporný",
   "power.balanced": "Vyvážený",
-  "power.performance": "Výkonný"
+  "power.performance": "Výkonný",
+  "panel.settings": "Nastavení",
+  "settings.back": "Zpět",
+  "settings.onBattery": "NA BATERII",
+  "settings.pluggedIn": "ZE SÍTĚ",
+  "settings.dontChange": "Neměnit",
+  "refresh.highest": "Nejvyšší",
+  "refresh.custom": "Vlastní…",
+  "refresh.typeRate": "Obnovovací frekvence v Hz",
+  "refresh.customClosest": "Váš displej neumí zobrazit přesně %1, proto se použije nejbližší frekvence, kterou nabízí: nyní %2. Určuje se znovu při každém použití, podle aktuálního rozlišení displeje.",
+  "refresh.customExact": "Váš displej nabízí %1, proto se použije beze změny. Při jiném rozlišení se použije nejbližší frekvence, kterou nabízí tam.",
+  "refresh.customLater": "Při použití displej zvolí nabízenou frekvenci nejbližší hodnotě %1."
 }

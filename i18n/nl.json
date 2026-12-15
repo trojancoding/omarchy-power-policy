@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "geen ingebouwd scherm",
   "power.power-saver": "Spaarstand",
   "power.balanced": "Balans",
-  "power.performance": "Prestaties"
+  "power.performance": "Prestaties",
+  "panel.settings": "Instellingen",
+  "settings.back": "Terug",
+  "settings.onBattery": "OP BATTERIJ",
+  "settings.pluggedIn": "AANGESLOTEN",
+  "settings.dontChange": "Niet wijzigen",
+  "refresh.highest": "Hoogste",
+  "refresh.custom": "Aangepast…",
+  "refresh.typeRate": "Verversingssnelheid in Hz",
+  "refresh.customClosest": "Je scherm kan niet precies %1 weergeven, dus wordt de dichtstbijzijnde snelheid gebruikt die het biedt: nu %2. Dit wordt elke keer dat het wordt toegepast opnieuw bepaald, op basis van de huidige resolutie van het scherm.",
+  "refresh.customExact": "Je scherm biedt %1, dus die wordt ongewijzigd gebruikt. Bij een andere resolutie wordt de dichtstbijzijnde snelheid gebruikt die daar beschikbaar is.",
+  "refresh.customLater": "Bij het toepassen gebruikt het scherm de aangeboden snelheid die het dichtst bij %1 ligt."
 }

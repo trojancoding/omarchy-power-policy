@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "dahili ekran yok",
   "power.power-saver": "Tasarruf",
   "power.balanced": "Dengeli",
-  "power.performance": "Performans"
+  "power.performance": "Performans",
+  "panel.settings": "Ayarlar",
+  "settings.back": "Geri",
+  "settings.onBattery": "PİLDE",
+  "settings.pluggedIn": "PRİZDE",
+  "settings.dontChange": "Değiştirilmesin",
+  "refresh.highest": "En yüksek",
+  "refresh.custom": "Özel…",
+  "refresh.typeRate": "Hz cinsinden yenileme hızı",
+  "refresh.customClosest": "Ekranınız tam olarak %1 gösteremiyor, bu yüzden sunduğu en yakın hız kullanılır: şu an %2. Bu, her uygulandığında ekranın o anki çözünürlüğüne göre yeniden hesaplanır.",
+  "refresh.customExact": "Ekranınız %1 sunuyor, bu yüzden olduğu gibi kullanılır. Başka bir çözünürlükte, orada sunulan en yakın hız kullanılır.",
+  "refresh.customLater": "Uygulandığında ekran, sunduğu hızlar arasından %1 değerine en yakın olanı kullanır."
 }

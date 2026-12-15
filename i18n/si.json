@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "අභ්‍යන්තර සංදර්ශකයක් නැත",
   "power.power-saver": "බල ඉතිරිය",
   "power.balanced": "සමබර",
-  "power.performance": "කාර්ය සාධනය"
+  "power.performance": "කාර්ය සාධනය",
+  "panel.settings": "සැකසුම්",
+  "settings.back": "ආපසු",
+  "settings.onBattery": "බැටරි බලයෙන්",
+  "settings.pluggedIn": "විදුලියෙන්",
+  "settings.dontChange": "වෙනස් නොකරන්න",
+  "refresh.highest": "ඉහළම",
+  "refresh.custom": "අභිරුචි…",
+  "refresh.typeRate": "නැවුම් අනුපාතය (Hz)",
+  "refresh.customClosest": "ඔබේ සංදර්ශකයට හරියටම %1 පෙන්විය නොහැකි බැවින්, එය ලබා දෙන ආසන්නතම අනුපාතය භාවිත වේ: දැන් %2. මෙය යෙදෙන සෑම විටම, සංදර්ශකයේ වත්මන් විභේදනය අනුව නැවත ගණනය කෙරේ.",
+  "refresh.customExact": "ඔබේ සංදර්ශකය %1 ලබා දෙන බැවින්, එය එලෙසම භාවිත වේ. වෙනත් විභේදනයකදී, එහිදී ලබා දෙන ආසන්නතම අනුපාතය භාවිත වේ.",
+  "refresh.customLater": "යෙදෙන විට, සංදර්ශකය එය ලබා දෙන අනුපාත අතරින් %1 ට ආසන්නතම අනුපාතය භාවිත කරයි."
 }

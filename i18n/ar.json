@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "لا توجد شاشة مدمجة",
   "power.power-saver": "موفر الطاقة",
   "power.balanced": "متوازن",
-  "power.performance": "عالي الأداء"
+  "power.performance": "عالي الأداء",
+  "panel.settings": "الإعدادات",
+  "settings.back": "رجوع",
+  "settings.onBattery": "على البطارية",
+  "settings.pluggedIn": "موصول بالشاحن",
+  "settings.dontChange": "دون تغيير",
+  "refresh.highest": "الأعلى",
+  "refresh.custom": "مخصص…",
+  "refresh.typeRate": "معدل التحديث بالهرتز",
+  "refresh.customClosest": "لا تستطيع شاشتك عرض %1 بالضبط، لذا يُستخدم أقرب معدل توفره: %2 حاليًا. ويُعاد حساب ذلك في كل مرة يُطبَّق فيها، وفق الدقة الحالية للشاشة.",
+  "refresh.customExact": "توفر شاشتك %1، لذا يُستخدم كما هو. وعند دقة أخرى، يُستخدم أقرب معدل متاح فيها.",
+  "refresh.customLater": "عند التطبيق، تستخدم الشاشة من بين المعدلات التي توفرها أقربها إلى %1."
 }

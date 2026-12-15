@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "nėra įmontuoto ekrano",
   "power.power-saver": "Taupymas",
   "power.balanced": "Balansas",
-  "power.performance": "Našumas"
+  "power.performance": "Našumas",
+  "panel.settings": "Nustatymai",
+  "settings.back": "Atgal",
+  "settings.onBattery": "IŠ BATERIJOS",
+  "settings.pluggedIn": "IŠ TINKLO",
+  "settings.dontChange": "Nekeisti",
+  "refresh.highest": "Didžiausias",
+  "refresh.custom": "Rankinis…",
+  "refresh.typeRate": "Atnaujinimo dažnis, Hz",
+  "refresh.customClosest": "Jūsų ekranas negali rodyti lygiai %1, todėl naudojamas artimiausias jo siūlomas dažnis: dabar %2. Tai iš naujo apskaičiuojama kaskart taikant, pagal dabartinę ekrano skyrą.",
+  "refresh.customExact": "Jūsų ekranas siūlo %1, todėl šis dažnis naudojamas nekeičiant. Esant kitai skyrai, naudojamas artimiausias ten siūlomas dažnis.",
+  "refresh.customLater": "Taikant ekranas naudoja tą siūlomą dažnį, kuris artimiausias %1."
 }

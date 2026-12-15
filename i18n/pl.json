@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "brak wbudowanego ekranu",
   "power.power-saver": "Oszczędny",
   "power.balanced": "Wyważony",
-  "power.performance": "Wydajność"
+  "power.performance": "Wydajność",
+  "panel.settings": "Ustawienia",
+  "settings.back": "Wstecz",
+  "settings.onBattery": "NA BATERII",
+  "settings.pluggedIn": "NA ZASILACZU",
+  "settings.dontChange": "Nie zmieniaj",
+  "refresh.highest": "Najwyższa",
+  "refresh.custom": "Własne…",
+  "refresh.typeRate": "Częstotliwość odświeżania w Hz",
+  "refresh.customClosest": "Twój ekran nie może wyświetlać dokładnie %1, więc używana jest najbliższa oferowana przez niego częstotliwość: obecnie %2. Jest ona wyznaczana od nowa przy każdym zastosowaniu, zgodnie z bieżącą rozdzielczością ekranu.",
+  "refresh.customExact": "Twój ekran oferuje %1, więc ta wartość jest używana bez zmian. Przy innej rozdzielczości używana jest najbliższa częstotliwość w niej dostępna.",
+  "refresh.customLater": "Przy zastosowaniu ekran używa oferowanej częstotliwości najbliższej wartości %1."
 }

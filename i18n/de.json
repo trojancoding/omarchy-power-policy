@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "kein interner Bildschirm",
   "power.power-saver": "Sparmodus",
   "power.balanced": "Ausgewogen",
-  "power.performance": "Leistung"
+  "power.performance": "Leistung",
+  "panel.settings": "Einstellungen",
+  "settings.back": "Zurück",
+  "settings.onBattery": "IM AKKUBETRIEB",
+  "settings.pluggedIn": "AM NETZ",
+  "settings.dontChange": "Nicht ändern",
+  "refresh.highest": "Höchste",
+  "refresh.custom": "Manuell…",
+  "refresh.typeRate": "Bildwiederholrate in Hz",
+  "refresh.customClosest": "Dein Bildschirm kann nicht genau %1 darstellen, daher wird die nächstgelegene Rate verwendet, die er anbietet: derzeit %2. Das wird bei jeder Anwendung neu ermittelt, passend zur aktuellen Auflösung des Bildschirms.",
+  "refresh.customExact": "Dein Bildschirm bietet %1 an, also wird dieser Wert unverändert verwendet. Bei einer anderen Auflösung wird die dort nächstgelegene angebotene Rate verwendet.",
+  "refresh.customLater": "Bei der Anwendung nutzt der Bildschirm die angebotene Rate, die %1 am nächsten liegt."
 }

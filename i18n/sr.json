@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "нема уграђеног екрана",
   "power.power-saver": "Штедња",
   "power.balanced": "Балансирано",
-  "power.performance": "Перформансе"
+  "power.performance": "Перформансе",
+  "panel.settings": "Подешавања",
+  "settings.back": "Назад",
+  "settings.onBattery": "НА БАТЕРИЈИ",
+  "settings.pluggedIn": "НА СТРУЈИ",
+  "settings.dontChange": "Не мењај",
+  "refresh.highest": "Највиша",
+  "refresh.custom": "Прилагођено…",
+  "refresh.typeRate": "Брзина освежавања у Hz",
+  "refresh.customClosest": "Ваш екран не може да прикаже тачно %1, па се користи најближа брзина коју нуди: тренутно %2. То се поново израчунава при свакој примени, према тренутној резолуцији екрана.",
+  "refresh.customExact": "Ваш екран нуди %1, па се та брзина користи без промене. При другој резолуцији користи се најближа брзина која је тамо понуђена.",
+  "refresh.customLater": "При примени екран користи брзину коју нуди, а која је најближа вредности %1."
 }

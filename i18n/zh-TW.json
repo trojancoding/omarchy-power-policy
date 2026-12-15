@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "無內建顯示器",
   "power.power-saver": "省電",
   "power.balanced": "平衡",
-  "power.performance": "效能"
+  "power.performance": "效能",
+  "panel.settings": "設定",
+  "settings.back": "返回",
+  "settings.onBattery": "使用電池",
+  "settings.pluggedIn": "已接上電源",
+  "settings.dontChange": "不變更",
+  "refresh.highest": "最高",
+  "refresh.custom": "自訂…",
+  "refresh.typeRate": "更新率（Hz）",
+  "refresh.customClosest": "你的螢幕無法精確顯示 %1，因此會使用它支援的最接近更新率：目前為 %2。每次套用時，都會依螢幕當下的解析度重新計算。",
+  "refresh.customExact": "你的螢幕支援 %1，因此會直接使用。在其他解析度下，則會使用該解析度支援的最接近更新率。",
+  "refresh.customLater": "套用時，螢幕會使用其支援且最接近 %1 的更新率。"
 }

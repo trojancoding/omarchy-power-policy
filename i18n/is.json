@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "enginn innbyggður skjár",
   "power.power-saver": "Sparnaður",
   "power.balanced": "Jafnvægi",
-  "power.performance": "Afköst"
+  "power.performance": "Afköst",
+  "panel.settings": "Stillingar",
+  "settings.back": "Til baka",
+  "settings.onBattery": "Á RAFHLÖÐU",
+  "settings.pluggedIn": "Í SAMBANDI",
+  "settings.dontChange": "Ekki breyta",
+  "refresh.highest": "Hæsta",
+  "refresh.custom": "Sérsniðið…",
+  "refresh.typeRate": "Endurnýjunartíðni í Hz",
+  "refresh.customClosest": "Skjárinn þinn getur ekki sýnt nákvæmlega %1, svo næsta tíðni sem hann býður upp á er notuð: %2 núna. Þetta er reiknað út aftur í hvert sinn sem það tekur gildi, miðað við núverandi upplausn skjásins.",
+  "refresh.customExact": "Skjárinn þinn býður upp á %1, svo sú tíðni er notuð óbreytt. Í annarri upplausn er notuð sú tíðni sem næst er og býðst þar.",
+  "refresh.customLater": "Þegar þetta tekur gildi notar skjárinn þá tíðni sem hann býður upp á og er næst %1."
 }

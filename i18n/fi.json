@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "ei sisäistä näyttöä",
   "power.power-saver": "Säästötila",
   "power.balanced": "Tasapaino",
-  "power.performance": "Tehokas"
+  "power.performance": "Tehokas",
+  "panel.settings": "Asetukset",
+  "settings.back": "Takaisin",
+  "settings.onBattery": "AKUN VARASSA",
+  "settings.pluggedIn": "VERKKOVIRRASSA",
+  "settings.dontChange": "Älä muuta",
+  "refresh.highest": "Korkein",
+  "refresh.custom": "Mukautettu…",
+  "refresh.typeRate": "Virkistystaajuus hertseinä",
+  "refresh.customClosest": "Näyttösi ei pysty näyttämään tarkalleen %1, joten käytetään lähintä sen tarjoamaa taajuutta: nyt %2. Tämä lasketaan uudelleen aina, kun asetus otetaan käyttöön, näytön nykyisen tarkkuuden mukaan.",
+  "refresh.customExact": "Näyttösi tarjoaa %1, joten sitä käytetään sellaisenaan. Muulla tarkkuudella käytetään lähintä siinä tarjolla olevaa taajuutta.",
+  "refresh.customLater": "Kun asetus otetaan käyttöön, näyttö käyttää tarjoamaansa taajuutta, joka on lähimpänä arvoa %1."
 }

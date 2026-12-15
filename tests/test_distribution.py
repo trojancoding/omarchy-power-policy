@@ -126,6 +126,8 @@ def test_the_repository_ships_no_orphaned_qml():
         "qml/PolicyText.qml",
         "qml/MappingRow.qml",
         "qml/StatusRow.qml",
+        "qml/SettingsView.qml",
+        "qml/SourceSettings.qml",
     }
     present = {str(p.relative_to(ROOT)) for p in ROOT.glob("*.qml")}
     present |= {str(p.relative_to(ROOT)) for p in (ROOT / "qml").glob("*.qml")}

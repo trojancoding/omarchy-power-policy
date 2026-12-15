@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "no internal display",
   "power.power-saver": "Power-saver",
   "power.balanced": "Balanced",
-  "power.performance": "Performance"
+  "power.performance": "Performance",
+  "panel.settings": "Settings",
+  "settings.back": "Back",
+  "settings.onBattery": "ON BATTERY",
+  "settings.pluggedIn": "PLUGGED IN",
+  "settings.dontChange": "Don't change",
+  "refresh.highest": "Highest",
+  "refresh.custom": "Custom…",
+  "refresh.typeRate": "Refresh rate in Hz",
+  "refresh.customClosest": "Your screen can't show exactly %1, so the closest rate it offers is used: %2 now. This is worked out again whenever it applies, at the screen's current resolution.",
+  "refresh.customExact": "Your screen offers %1, so it is used as is. At another resolution, the closest rate offered there is used.",
+  "refresh.customLater": "When it applies, the screen uses the rate it offers closest to %1."
 }

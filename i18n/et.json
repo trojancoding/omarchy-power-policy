@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "sisseehitatud kuvar puudub",
   "power.power-saver": "Säästlik",
   "power.balanced": "Tasakaalus",
-  "power.performance": "Jõudlus"
+  "power.performance": "Jõudlus",
+  "panel.settings": "Seaded",
+  "settings.back": "Tagasi",
+  "settings.onBattery": "AKUTOITEL",
+  "settings.pluggedIn": "VOOLUVÕRGUS",
+  "settings.dontChange": "Jäta muutmata",
+  "refresh.highest": "Kõrgeim",
+  "refresh.custom": "Kohandatud…",
+  "refresh.typeRate": "Värskendussagedus hertsides",
+  "refresh.customClosest": "Sinu kuvar ei suuda näidata täpselt %1, seega kasutatakse lähimat sagedust, mida see pakub: praegu %2. Seda arvutatakse uuesti iga kord, kui see rakendub, kuvari praeguse eraldusvõime järgi.",
+  "refresh.customExact": "Sinu kuvar pakub %1, seega kasutatakse seda muutmata kujul. Muu eraldusvõime korral kasutatakse seal pakutavat lähimat sagedust.",
+  "refresh.customLater": "Rakendumisel kasutab kuvar pakutavat sagedust, mis on lähim väärtusele %1."
 }

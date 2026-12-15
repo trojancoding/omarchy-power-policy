@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "بدون نمایشگر داخلی",
   "power.power-saver": "صرفه‌جویی",
   "power.balanced": "متعادل",
-  "power.performance": "عملکرد"
+  "power.performance": "عملکرد",
+  "panel.settings": "تنظیمات",
+  "settings.back": "بازگشت",
+  "settings.onBattery": "روی باتری",
+  "settings.pluggedIn": "متصل به برق",
+  "settings.dontChange": "بدون تغییر",
+  "refresh.highest": "بالاترین",
+  "refresh.custom": "سفارشی…",
+  "refresh.typeRate": "نرخ تازه‌سازی به هرتز",
+  "refresh.customClosest": "نمایشگر شما نمی‌تواند دقیقاً %1 را نشان دهد، پس نزدیک‌ترین نرخی که ارائه می‌دهد استفاده می‌شود: اکنون %2. این هر بار که اعمال شود، بر اساس وضوح فعلی نمایشگر دوباره محاسبه می‌شود.",
+  "refresh.customExact": "نمایشگر شما %1 را ارائه می‌دهد، پس همان بدون تغییر استفاده می‌شود. در وضوحی دیگر، نزدیک‌ترین نرخی که آنجا ارائه می‌شود استفاده می‌شود.",
+  "refresh.customLater": "هنگام اعمال، نمایشگر از میان نرخ‌هایی که ارائه می‌دهد، نزدیک‌ترین نرخ به %1 را به کار می‌برد."
 }

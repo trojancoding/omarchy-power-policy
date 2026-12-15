@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "fără ecran integrat",
   "power.power-saver": "Economisire",
   "power.balanced": "Echilibrat",
-  "power.performance": "Performanță"
+  "power.performance": "Performanță",
+  "panel.settings": "Setări",
+  "settings.back": "Înapoi",
+  "settings.onBattery": "PE BATERIE",
+  "settings.pluggedIn": "LA PRIZĂ",
+  "settings.dontChange": "Nu modifica",
+  "refresh.highest": "Cea mai mare",
+  "refresh.custom": "Manual…",
+  "refresh.typeRate": "Rată de reîmprospătare în Hz",
+  "refresh.customClosest": "Ecranul tău nu poate afișa exact %1, așa că se folosește cea mai apropiată rată pe care o oferă: acum %2. Aceasta se recalculează de fiecare dată când se aplică, în funcție de rezoluția curentă a ecranului.",
+  "refresh.customExact": "Ecranul tău oferă %1, așa că rata se folosește ca atare. La o altă rezoluție, se folosește cea mai apropiată rată oferită acolo.",
+  "refresh.customLater": "Când se aplică, ecranul folosește rata oferită cea mai apropiată de %1."
 }

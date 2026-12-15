@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "内蔵ディスプレイなし",
   "power.power-saver": "省電力",
   "power.balanced": "バランス",
-  "power.performance": "パフォーマンス"
+  "power.performance": "パフォーマンス",
+  "panel.settings": "設定",
+  "settings.back": "戻る",
+  "settings.onBattery": "バッテリー駆動中",
+  "settings.pluggedIn": "電源接続中",
+  "settings.dontChange": "変更しない",
+  "refresh.highest": "最高",
+  "refresh.custom": "カスタム…",
+  "refresh.typeRate": "リフレッシュレート (Hz)",
+  "refresh.customClosest": "お使いのディスプレイはちょうど %1 では表示できないため、対応するうち最も近いレートを使います（現在は %2）。適用されるたびに、そのときのディスプレイの解像度で計算し直します。",
+  "refresh.customExact": "お使いのディスプレイは %1 に対応しているため、そのまま使います。別の解像度では、その解像度で対応する最も近いレートを使います。",
+  "refresh.customLater": "適用時、ディスプレイは対応するレートのうち %1 に最も近いものを使います。"
 }

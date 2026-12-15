@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "walang panloob na display",
   "power.power-saver": "Tipid",
   "power.balanced": "Balanse",
-  "power.performance": "Pagganap"
+  "power.performance": "Pagganap",
+  "panel.settings": "Mga Setting",
+  "settings.back": "Bumalik",
+  "settings.onBattery": "NASA BATERYA",
+  "settings.pluggedIn": "NAKASAKSAK",
+  "settings.dontChange": "Huwag baguhin",
+  "refresh.highest": "Pinakamataas",
+  "refresh.custom": "Pasadya…",
+  "refresh.typeRate": "Bilis ng pag-refresh sa Hz",
+  "refresh.customClosest": "Hindi kayang ipakita ng iyong display ang eksaktong %1, kaya ginagamit ang pinakamalapit na bilis na inaalok nito: %2 ngayon. Kinakalkula itong muli tuwing ilalapat, ayon sa kasalukuyang resolution ng display.",
+  "refresh.customExact": "Inaalok ng iyong display ang %1, kaya ginagamit ito nang walang pagbabago. Sa ibang resolution, ginagamit ang pinakamalapit na bilis na inaalok doon.",
+  "refresh.customLater": "Kapag inilapat, ginagamit ng display ang inaalok nitong bilis na pinakamalapit sa %1."
 }

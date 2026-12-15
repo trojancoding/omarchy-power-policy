@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "gan scáileán ionsuite",
   "power.power-saver": "Coigilt",
   "power.balanced": "Cothrom",
-  "power.performance": "Feidhmíocht"
+  "power.performance": "Feidhmíocht",
+  "panel.settings": "Socruithe",
+  "settings.back": "Ar ais",
+  "settings.onBattery": "AR CEALLRA",
+  "settings.pluggedIn": "AR LÍONRA",
+  "settings.dontChange": "Ná hathraigh",
+  "refresh.highest": "An ceann is airde",
+  "refresh.custom": "Saincheap…",
+  "refresh.typeRate": "Ráta athnuachana in Hz",
+  "refresh.customClosest": "Ní féidir le do scáileán %1 a thaispeáint go díreach, mar sin úsáidtear an ráta is gaire a thairgeann sé: %2 anois. Oibrítear é seo amach arís gach uair a chuirtear i bhfeidhm é, de réir thaifeach reatha an scáileáin.",
+  "refresh.customExact": "Tairgeann do scáileán %1, mar sin úsáidtear é mar atá. Ag taifeach eile, úsáidtear an ráta is gaire a thairgtear ansin.",
+  "refresh.customLater": "Nuair a chuirtear i bhfeidhm é, úsáideann an scáileán an ráta a thairgeann sé is gaire do %1."
 }

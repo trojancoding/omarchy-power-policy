@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "कोई अंतर्निहित डिस्प्ले नहीं",
   "power.power-saver": "पावर-सेवर",
   "power.balanced": "संतुलित",
-  "power.performance": "प्रदर्शन"
+  "power.performance": "प्रदर्शन",
+  "panel.settings": "सेटिंग्स",
+  "settings.back": "वापस",
+  "settings.onBattery": "बैटरी पर",
+  "settings.pluggedIn": "चार्जर पर",
+  "settings.dontChange": "न बदलें",
+  "refresh.highest": "सर्वोच्च",
+  "refresh.custom": "कस्टम…",
+  "refresh.typeRate": "Hz में रिफ्रेश रेट",
+  "refresh.customClosest": "आपका डिस्प्ले ठीक %1 नहीं दिखा सकता, इसलिए वह जो रेट देता है उनमें से सबसे नज़दीकी का उपयोग होता है: अभी %2। हर बार लागू होने पर इसे डिस्प्ले के मौजूदा रिज़ॉल्यूशन के अनुसार फिर से तय किया जाता है।",
+  "refresh.customExact": "आपका डिस्प्ले %1 देता है, इसलिए इसका उपयोग जैसा है वैसा ही होता है। किसी दूसरे रिज़ॉल्यूशन पर, वहाँ उपलब्ध सबसे नज़दीकी रेट का उपयोग होता है।",
+  "refresh.customLater": "लागू होने पर, डिस्प्ले अपने दिए गए रेट में से %1 के सबसे नज़दीकी रेट का उपयोग करता है।"
 }

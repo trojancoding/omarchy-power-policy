@@ -63,6 +63,8 @@ LANGUAGES = [
 
 # Brand names and glyphs stay as they are.
 BRAND = {"Power Policy"}
+# Option values the QML sends or compares, never shows.
+OPTION_VALUES = {"system-default", "none", "highest", "custom"}
 
 
 def catalog(code):
@@ -100,7 +102,7 @@ def test_each_catalog_is_flat_text_and_translates_every_string():
 
 def test_section_headers_stay_upper_case_like_the_shells_own():
     for code in LANGUAGES:
-        for key in ("panel.mapping", "panel.applyNow"):
+        for key in ("panel.mapping", "panel.applyNow", "settings.onBattery", "settings.pluggedIn"):
             value = catalog(code)[key]
             assert value == value.upper(), (code, key)
 
@@ -122,7 +124,7 @@ def test_no_display_property_holds_untranslated_english():
     )
     for name, source in qml_sources().items():
         for literal in display.findall(source):
-            if literal in BRAND or literal == "system-default":
+            if literal in BRAND or literal in OPTION_VALUES:
                 continue
             assert not re.search(r"[A-Za-z]{2}", literal), (name, literal)
 
@@ -151,3 +153,25 @@ def test_the_automatic_toggle_label_fits_on_one_line():
     """The shell's Toggle does not wrap its label; the description does."""
     for code in LANGUAGES:
         assert len(catalog(code)["panel.automatic"]) <= 32, code
+
+
+def test_dropdown_choices_fit_the_dropdown():
+    """The shell's Dropdown elides; a choice cut short cannot be told apart."""
+    for code in LANGUAGES:
+        strings = catalog(code)
+        keys = ["refresh.highest", "refresh.custom", "settings.dontChange"]
+        keys += [key for key in strings if key.startswith("power.")]
+        for key in keys:
+            assert len(strings[key]) <= 24, (code, key, strings[key])
+
+
+def test_custom_explanations_keep_their_placeholders():
+    placeholders = {
+        "refresh.customClosest": ("%1", "%2"),
+        "refresh.customExact": ("%1",),
+        "refresh.customLater": ("%1",),
+    }
+    for code in LANGUAGES:
+        for key, needed in placeholders.items():
+            for placeholder in needed:
+                assert catalog(code)[key].count(placeholder) == 1, (code, key, placeholder)

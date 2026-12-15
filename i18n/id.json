@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "tidak ada layar bawaan",
   "power.power-saver": "Hemat daya",
   "power.balanced": "Seimbang",
-  "power.performance": "Performa"
+  "power.performance": "Performa",
+  "panel.settings": "Pengaturan",
+  "settings.back": "Kembali",
+  "settings.onBattery": "PAKAI BATERAI",
+  "settings.pluggedIn": "PAKAI LISTRIK",
+  "settings.dontChange": "Jangan ubah",
+  "refresh.highest": "Tertinggi",
+  "refresh.custom": "Kustom…",
+  "refresh.typeRate": "Laju penyegaran dalam Hz",
+  "refresh.customClosest": "Layar Anda tidak bisa menampilkan tepat %1, jadi yang digunakan adalah laju terdekat yang ditawarkannya: %2 saat ini. Ini dihitung ulang setiap kali diterapkan, sesuai resolusi layar saat itu.",
+  "refresh.customExact": "Layar Anda menawarkan %1, jadi laju itu digunakan apa adanya. Pada resolusi lain, yang digunakan adalah laju terdekat yang ditawarkan di sana.",
+  "refresh.customLater": "Saat diterapkan, layar menggunakan laju yang ditawarkannya yang paling dekat dengan %1."
 }

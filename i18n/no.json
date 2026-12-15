@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "ingen innebygd skjerm",
   "power.power-saver": "Sparemodus",
   "power.balanced": "Balansert",
-  "power.performance": "Ytelse"
+  "power.performance": "Ytelse",
+  "panel.settings": "Innstillinger",
+  "settings.back": "Tilbake",
+  "settings.onBattery": "PÅ BATTERI",
+  "settings.pluggedIn": "TILKOBLET",
+  "settings.dontChange": "Ikke endre",
+  "refresh.highest": "Høyeste",
+  "refresh.custom": "Manuell…",
+  "refresh.typeRate": "Oppdateringsfrekvens i Hz",
+  "refresh.customClosest": "Skjermen din kan ikke vise nøyaktig %1, så den nærmeste frekvensen den tilbyr, brukes: %2 nå. Dette beregnes på nytt hver gang det tas i bruk, ut fra skjermens nåværende oppløsning.",
+  "refresh.customExact": "Skjermen din tilbyr %1, så den brukes som den er. Ved en annen oppløsning brukes den nærmeste frekvensen som tilbys der.",
+  "refresh.customLater": "Når det tas i bruk, bruker skjermen den frekvensen den tilbyr som ligger nærmest %1."
 }

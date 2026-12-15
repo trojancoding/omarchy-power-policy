@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "کوئی بلٹ ان ڈسپلے نہیں",
   "power.power-saver": "پاور سیور",
   "power.balanced": "متوازن",
-  "power.performance": "کارکردگی"
+  "power.performance": "کارکردگی",
+  "panel.settings": "ترتیبات",
+  "settings.back": "واپس",
+  "settings.onBattery": "بیٹری پر",
+  "settings.pluggedIn": "چارجر سے منسلک",
+  "settings.dontChange": "تبدیل نہ کریں",
+  "refresh.highest": "سب سے زیادہ",
+  "refresh.custom": "حسبِ منشا…",
+  "refresh.typeRate": "Hz میں ریفریش ریٹ",
+  "refresh.customClosest": "آپ کا ڈسپلے بالکل %1 نہیں دکھا سکتا، اس لیے اس کا پیش کردہ قریب ترین ریٹ استعمال ہوتا ہے: ابھی %2۔ یہ ہر بار لاگو ہونے پر ڈسپلے کی موجودہ ریزولوشن کے مطابق دوبارہ طے کیا جاتا ہے۔",
+  "refresh.customExact": "آپ کا ڈسپلے %1 پیش کرتا ہے، اس لیے اسے جوں کا توں استعمال کیا جاتا ہے۔ کسی دوسری ریزولوشن پر، وہاں دستیاب قریب ترین ریٹ استعمال ہوتا ہے۔",
+  "refresh.customLater": "لاگو ہونے پر، ڈسپلے اپنے پیش کردہ ریٹس میں سے %1 کے قریب ترین ریٹ استعمال کرتا ہے۔"
 }

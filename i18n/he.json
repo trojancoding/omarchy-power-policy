@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "אין תצוגה מובנית",
   "power.power-saver": "חיסכון",
   "power.balanced": "מאוזן",
-  "power.performance": "ביצועים"
+  "power.performance": "ביצועים",
+  "panel.settings": "הגדרות",
+  "settings.back": "חזרה",
+  "settings.onBattery": "על סוללה",
+  "settings.pluggedIn": "מחובר לחשמל",
+  "settings.dontChange": "ללא שינוי",
+  "refresh.highest": "הגבוה ביותר",
+  "refresh.custom": "מותאם אישית…",
+  "refresh.typeRate": "קצב רענון בהרץ",
+  "refresh.customClosest": "המסך שלך לא יכול להציג בדיוק %1, ולכן נעשה שימוש בקצב הקרוב ביותר שהוא מציע: כרגע %2. החישוב נעשה מחדש בכל פעם שההגדרה מוחלת, לפי הרזולוציה הנוכחית של המסך.",
+  "refresh.customExact": "המסך שלך מציע %1, ולכן נעשה בו שימוש כפי שהוא. ברזולוציה אחרת, נעשה שימוש בקצב הקרוב ביותר שמוצע בה.",
+  "refresh.customLater": "כשההגדרה מוחלת, המסך משתמש בקצב שהוא מציע הקרוב ביותר ל־%1."
 }

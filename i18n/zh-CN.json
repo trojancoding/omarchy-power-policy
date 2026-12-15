@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "无内置显示器",
   "power.power-saver": "省电",
   "power.balanced": "均衡",
-  "power.performance": "性能"
+  "power.performance": "性能",
+  "panel.settings": "设置",
+  "settings.back": "返回",
+  "settings.onBattery": "电池供电",
+  "settings.pluggedIn": "已接通电源",
+  "settings.dontChange": "不更改",
+  "refresh.highest": "最高",
+  "refresh.custom": "自定义…",
+  "refresh.typeRate": "刷新率（Hz）",
+  "refresh.customClosest": "你的显示器无法精确显示 %1，因此使用它支持的最接近的刷新率：当前为 %2。每次应用时，都会按显示器当前的分辨率重新计算。",
+  "refresh.customExact": "你的显示器支持 %1，因此按原值使用。在其他分辨率下，则使用该分辨率支持的最接近的刷新率。",
+  "refresh.customLater": "应用时，显示器会使用其支持的最接近 %1 的刷新率。"
 }

@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "sem tela integrada",
   "power.power-saver": "Economia",
   "power.balanced": "Equilibrado",
-  "power.performance": "Desempenho"
+  "power.performance": "Desempenho",
+  "panel.settings": "Configurações",
+  "settings.back": "Voltar",
+  "settings.onBattery": "NA BATERIA",
+  "settings.pluggedIn": "NA TOMADA",
+  "settings.dontChange": "Não alterar",
+  "refresh.highest": "A mais alta",
+  "refresh.custom": "Manual…",
+  "refresh.typeRate": "Taxa de atualização em Hz",
+  "refresh.customClosest": "Sua tela não consegue exibir exatamente %1, então é usada a taxa mais próxima que ela oferece: %2 no momento. Isso é recalculado sempre que é aplicado, de acordo com a resolução atual da tela.",
+  "refresh.customExact": "Sua tela oferece %1, então essa taxa é usada sem alterações. Em outra resolução, é usada a taxa mais próxima disponível nela.",
+  "refresh.customLater": "Ao aplicar, a tela usa a taxa que oferece mais próxima de %1."
 }

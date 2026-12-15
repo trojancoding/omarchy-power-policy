@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "nav iebūvētā ekrāna",
   "power.power-saver": "Taupīšana",
   "power.balanced": "Sabalansēts",
-  "power.performance": "Veiktspēja"
+  "power.performance": "Veiktspēja",
+  "panel.settings": "Iestatījumi",
+  "settings.back": "Atpakaļ",
+  "settings.onBattery": "NO BATERIJAS",
+  "settings.pluggedIn": "NO TĪKLA",
+  "settings.dontChange": "Nemainīt",
+  "refresh.highest": "Augstākais",
+  "refresh.custom": "Pielāgots…",
+  "refresh.typeRate": "Atsvaidzes ātrums (Hz)",
+  "refresh.customClosest": "Jūsu ekrāns nevar rādīt tieši %1, tāpēc tiek izmantots tuvākais tā piedāvātais ātrums: pašlaik %2. Tas tiek aprēķināts no jauna katru reizi, kad iestatījums tiek lietots, atbilstoši ekrāna pašreizējai izšķirtspējai.",
+  "refresh.customExact": "Jūsu ekrāns piedāvā %1, tāpēc tas tiek izmantots bez izmaiņām. Citā izšķirtspējā tiek izmantots tuvākais tur piedāvātais ātrums.",
+  "refresh.customLater": "Lietojot ekrāns izmanto to piedāvāto ātrumu, kas ir vistuvāk %1."
 }

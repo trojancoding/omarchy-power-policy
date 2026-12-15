@@ -28,7 +28,9 @@ QtObject {
 
   function refresh() { run(["status"]) }
   function useProfile(id) { run(["use", String(id)]) }
-  function setAutomatic(enabled) { run(["config", "update", JSON.stringify({ automaticApply: !!enabled })]) }
+  function setAutomatic(enabled) { updateSettings({ automaticApply: !!enabled }) }
+  // A partial settings change; waiting ones are merged by CommandQueue.
+  function updateSettings(patch) { run(["config", "update", JSON.stringify(patch)]) }
   function sync(display) { run(display ? ["sync", "display"] : ["sync"]) }
 
   function run(args) {

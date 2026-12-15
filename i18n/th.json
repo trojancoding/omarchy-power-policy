@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "ไม่มีจอภาพในตัว",
   "power.power-saver": "ประหยัดไฟ",
   "power.balanced": "สมดุล",
-  "power.performance": "ประสิทธิภาพ"
+  "power.performance": "ประสิทธิภาพ",
+  "panel.settings": "การตั้งค่า",
+  "settings.back": "กลับ",
+  "settings.onBattery": "ใช้แบตเตอรี่",
+  "settings.pluggedIn": "เสียบปลั๊กอยู่",
+  "settings.dontChange": "ไม่เปลี่ยน",
+  "refresh.highest": "สูงสุด",
+  "refresh.custom": "กำหนดเอง…",
+  "refresh.typeRate": "อัตรารีเฟรช (Hz)",
+  "refresh.customClosest": "หน้าจอของคุณแสดงผลที่ %1 พอดีไม่ได้ จึงใช้อัตราที่ใกล้ที่สุดที่หน้าจอรองรับแทน ซึ่งขณะนี้คือ %2 ค่านี้จะคำนวณใหม่ทุกครั้งที่นำไปใช้ ตามความละเอียดปัจจุบันของหน้าจอ",
+  "refresh.customExact": "หน้าจอของคุณรองรับ %1 จึงใช้ค่านี้ตามเดิม หากใช้ความละเอียดอื่น จะใช้อัตราที่ใกล้ที่สุดที่รองรับในความละเอียดนั้น",
+  "refresh.customLater": "เมื่อนำไปใช้ หน้าจอจะใช้อัตราที่รองรับซึ่งใกล้กับ %1 มากที่สุด"
 }

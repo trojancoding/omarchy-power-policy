@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "hakuna skrini ya ndani",
   "power.power-saver": "Okoa nguvu",
   "power.balanced": "Uwiano",
-  "power.performance": "Utendaji"
+  "power.performance": "Utendaji",
+  "panel.settings": "Mipangilio",
+  "settings.back": "Nyuma",
+  "settings.onBattery": "KWENYE BETRI",
+  "settings.pluggedIn": "IMECHOMEKWA",
+  "settings.dontChange": "Usibadilishe",
+  "refresh.highest": "Cha juu zaidi",
+  "refresh.custom": "Maalum…",
+  "refresh.typeRate": "Kiwango cha marudio kwa Hz",
+  "refresh.customClosest": "Skrini yako haiwezi kuonyesha %1 kamili, kwa hivyo kiwango cha karibu zaidi inachotoa ndicho kinachotumika: %2 kwa sasa. Hiki hukokotolewa upya kila kinapotumika, kulingana na mwonekano wa sasa wa skrini.",
+  "refresh.customExact": "Skrini yako inatoa %1, kwa hivyo kinatumika kama kilivyo. Kwenye mwonekano mwingine, kiwango cha karibu zaidi kinachotolewa hapo ndicho kinachotumika.",
+  "refresh.customLater": "Kinapotumika, skrini hutumia kiwango inachotoa kilicho karibu zaidi na %1."
 }

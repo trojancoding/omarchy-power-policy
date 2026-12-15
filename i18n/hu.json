@@ -17,5 +17,16 @@
   "panel.noInternalDisplay": "nincs beépített kijelző",
   "power.power-saver": "Takarékos",
   "power.balanced": "Egyensúly",
-  "power.performance": "Teljes erő"
+  "power.performance": "Teljes erő",
+  "panel.settings": "Beállítások",
+  "settings.back": "Vissza",
+  "settings.onBattery": "AKKUMULÁTORRÓL",
+  "settings.pluggedIn": "HÁLÓZATRÓL",
+  "settings.dontChange": "Nincs változtatás",
+  "refresh.highest": "Legmagasabb",
+  "refresh.custom": "Egyéni…",
+  "refresh.typeRate": "Frissítési gyakoriság Hz-ben",
+  "refresh.customClosest": "A kijelző nem képes pontosan %1 megjelenítésére, ezért az általa kínált legközelebbi gyakoriságot használja: jelenleg %2. Ezt minden alkalmazáskor újra kiszámítja, a kijelző aktuális felbontása alapján.",
+  "refresh.customExact": "A kijelző kínálja a(z) %1 értéket, így változatlanul ezt használja. Más felbontásnál az ott elérhető legközelebbi gyakoriságot használja.",
+  "refresh.customLater": "Alkalmazáskor a kijelző az általa kínált gyakoriságok közül a(z) %1 értékhez legközelebbit használja."
 }
