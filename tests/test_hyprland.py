@@ -136,3 +136,31 @@ def test_the_lua_call_is_the_first_attempt():
 
     assert first_apply[:2] == ["hyprctl", "eval"]
     assert json.dumps(first_apply).count("hl.monitor") == 1
+
+
+# --- a panel that is switched off (DPMS) -------------------------------------
+
+
+def test_a_change_to_a_dark_panel_is_accepted_without_the_rate_moving():
+    """With DPMS off, Hyprland answers ok, keeps reporting the old rate, and
+    commits the new mode when the panel wakes: resuming with the lid closed
+    and the charger just plugged in must not read that as a failure."""
+    hypr, run = adapter({**LAPTOP, "dpmsStatus": False})  # still 60 Hz
+
+    assert hypr.set_refresh(165.0).ok
+    assert run.count("hyprctl eval") == 1
+
+
+def test_a_dark_panel_is_sent_the_mode_even_when_it_reports_that_rate():
+    """Its reported rate can be stale beside a mode still waiting for wake,
+    and a modeset cannot flicker a panel that is off."""
+    hypr, run = adapter({**LAPTOP, "dpmsStatus": False})
+
+    assert hypr.set_refresh(60.0).ok
+    assert run.count("hyprctl eval") == 1
+
+
+def test_a_lit_panel_still_verifies_its_rate():
+    hypr, _ = adapter({**LAPTOP, "dpmsStatus": True})
+
+    assert "stayed at 60.00 Hz" in hypr.set_refresh(165.0).message

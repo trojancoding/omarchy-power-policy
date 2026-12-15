@@ -30,6 +30,9 @@ class InternalPanel:
     # Rates offered at the current resolution only: this plugin never changes
     # resolution, so a rate advertised for another one cannot be applied.
     modes: tuple[float, ...]
+    # False while the panel is switched off (lid closed, idle blank): Hyprland
+    # then holds a new mode until wake and keeps reporting the old rate.
+    lit: bool = True
 
     @classmethod
     def from_monitor(cls, monitor: dict[str, Any]) -> InternalPanel:
@@ -50,6 +53,7 @@ class InternalPanel:
             scale=float(monitor.get("scale", 1)),
             refresh=float(refresh) if isinstance(refresh, (int, float)) else None,
             modes=tuple(sorted(rates)),
+            lit=monitor.get("dpmsStatus", True) is not False,
         )
 
 
@@ -85,9 +89,11 @@ class HyprlandAdapter:
             return Result(False, "Internal display is unavailable")
         if refresh not in panel.modes:
             return Result(False, "Requested refresh rate is not advertised")
-        if panel.refresh is not None and abs(panel.refresh - refresh) <= SAME_RATE_HZ:
+        if panel.lit and panel.refresh is not None and abs(panel.refresh - refresh) <= SAME_RATE_HZ:
             # Every Hyprland reload re-runs the display sync; re-sending the
             # mode in effect would only flicker the panel through a modeset.
+            # A dark panel is always sent it: its reported rate may be stale
+            # beside a mode still waiting for wake, and nothing can flicker.
             return Result(True)
         if not panel.width or not panel.height:
             return Result(False, "Internal display has no active resolution")
@@ -119,6 +125,10 @@ class HyprlandAdapter:
         panel = self.internal_panel()
         if panel is None or panel.refresh is None:
             return Result(False, "Internal display is unavailable")
+        if not panel.lit:
+            # Hyprland holds the mode until the panel wakes and reports the
+            # old rate until then, so there is nothing to verify yet.
+            return Result(True)
         if abs(panel.refresh - refresh) > SAME_RATE_HZ:
             return Result(False, f"Refresh rate stayed at {panel.refresh:.2f} Hz")
         return Result(True)
