@@ -27,6 +27,11 @@ Click the battery icon in the bar to open the panel.
 - **Apply now** applies a profile immediately. It does not change the mapping, so
   the next plug or unplug follows the mapping again.
 - **System** stops the plugin from changing anything until you pick a profile.
+- **Settings** (the gear) sets the power profile and refresh rate for each
+  power source. Pick a rate from the list, or choose **Custom…** and type one:
+  the closest rate your screen offers at its current resolution is used, and
+  the panel shows which one that is. A change to the profile in effect applies
+  right away.
 
 The bottom of the panel shows the values actually in effect.
 
@@ -38,9 +43,10 @@ sets the rate again, since the monitor config would otherwise put it back.
 ## Configure
 
 Profiles live in `~/.config/omarchy/power-policy.json`. Until that file exists
-the defaults above apply; toggling the automatic switch saves it, or create it
-yourself. Edit it to rename a profile, change its values, or map a different
-one to each power source:
+the defaults above apply; changing anything in the panel saves it, or create it
+yourself. The panel's Settings cover each power source's power profile and
+refresh rate; edit the file to rename a profile or map a different one to each
+power source:
 
 ```json
 {
@@ -112,12 +118,14 @@ old QML until it restarts.
 
 ```text
 BarWidget.qml  Panel.qml  Service.qml   entry points: bar icon, panel, shell service
-qml/           PolicyClient (command queue), PolicyText (translated text), panel rows
+qml/           PolicyClient (command queue), PolicyText (translated text), panel rows,
+               SettingsView / SourceSettings (the settings page), RefreshChoice.js
 i18n/          the panel's text in each of Omarchy's 50 languages
 bin/           omarchy-power-policy, the command the QML calls
 src/omarchy_power_policy/
   cli.py         argument routing, JSON replies, exit codes
   commands.py    status, use, sync, config update
+  settings.py    checking and applying a settings change from the panel
   policy.py      which profile applies, when, and applying it
   refresh.py     resolving "highest" / "prefer60" to an offered rate
   state.py       per-session state, shared under a lock
@@ -160,8 +168,9 @@ The panel follows the language picked under Setup > Region > Language. Each
 - **To add a string,** add it to `i18n/en.json` and to every other catalog,
   then read it in QML with `strings.t("key")`. If you cannot translate it into
   a language, say so in the pull request.
-- The two power-state names must fit an Apply-now button (14 characters), and
-  the automatic toggle's label must fit on one line (32).
+- The two power-state names must fit an Apply-now button (14 characters), the
+  automatic toggle's label must fit on one line (32), and each settings
+  dropdown choice must fit its dropdown (24).
 - Messages from the Python command are diagnostics and stay in English.
 
 ## License
