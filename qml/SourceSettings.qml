@@ -50,7 +50,6 @@ Column {
 
   function reset() {
     row.customMode = false
-    saveTimer.stop()
   }
 
   function save(fields) {
@@ -115,8 +114,9 @@ Column {
   property real sentHz: NaN
   onStoredRefreshChanged: row.sentHz = NaN
 
+  // Called only when an edit finishes (Enter, Esc, the focus leaving): a
+  // half-typed "1" on the way to "144" must never be saved and applied.
   function saveRate() {
-    saveTimer.stop()
     if (isNaN(row.typedHz) || row.typedHz === row.storedRefresh || row.typedHz === row.sentHz) return
     row.sentHz = row.typedHz
     row.save({ refreshTarget: row.typedHz })
@@ -133,7 +133,7 @@ Column {
 
   // Keep the field on the saved value while nobody is typing in it.
   function syncField() {
-    if (row.showsCustom && !rateField.activeFocus && !saveTimer.running && row.choice.hz !== null)
+    if (row.showsCustom && !rateField.activeFocus && row.choice.hz !== null)
       rateField.text = String(Math.round(row.choice.hz))
   }
   onChoiceChanged: row.syncField()
@@ -260,7 +260,6 @@ Column {
       hasCursor: row.cursorKey === row.sourceKey + ".rate"
       validator: IntValidator { bottom: 1; top: 1000 }
       inputMethodHints: Qt.ImhDigitsOnly
-      onTextEdited: saveTimer.restart()
       onEditingFinished: row.saveRate()
       Keys.onReturnPressed: { row.saveRate(); row.released() }
       Keys.onEnterPressed: { row.saveRate(); row.released() }
@@ -278,11 +277,5 @@ Column {
     wrapMode: Text.WordWrap
     font.family: row.fontFamily
     font.pixelSize: Style.font.bodySmall
-  }
-
-  Timer {
-    id: saveTimer
-    interval: 600
-    onTriggered: row.saveRate()
   }
 }

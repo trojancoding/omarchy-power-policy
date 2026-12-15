@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import json
 import re
+import time
+from collections.abc import Callable
 from dataclasses import dataclass
 from typing import Any
 
@@ -16,6 +18,10 @@ _CONNECTOR = re.compile(r"^[A-Za-z0-9._:-]+$")
 _INTERNAL_PREFIXES = ("edp", "lvds", "dsi")
 # Rates closer than this are the same mode (60.001 Hz is 60 Hz).
 SAME_RATE_HZ = 1.0
+# Right after a modeset Hyprland can report the old rate for a moment, so a
+# change is re-read for this long before it counts as refused.
+VERIFY_SECONDS = 1.5
+_VERIFY_STEP_SECONDS = 0.1
 
 
 @dataclass(frozen=True)
@@ -58,8 +64,9 @@ class InternalPanel:
 
 
 class HyprlandAdapter:
-    def __init__(self, run: Run) -> None:
+    def __init__(self, run: Run, sleep: Callable[[float], None] = time.sleep) -> None:
         self._run = run
+        self._sleep = sleep
 
     def internal_panel(self) -> InternalPanel | None:
         """The one enabled eDP/LVDS/DSI monitor, or None when there is none,
@@ -121,14 +128,20 @@ class HyprlandAdapter:
         return False
 
     def _verify(self, refresh: float) -> Result:
-        """hyprctl can answer ok and leave the rate where it was."""
-        panel = self.internal_panel()
-        if panel is None or panel.refresh is None:
-            return Result(False, "Internal display is unavailable")
-        if not panel.lit:
-            # Hyprland holds the mode until the panel wakes and reports the
-            # old rate until then, so there is nothing to verify yet.
-            return Result(True)
-        if abs(panel.refresh - refresh) > SAME_RATE_HZ:
-            return Result(False, f"Refresh rate stayed at {panel.refresh:.2f} Hz")
-        return Result(True)
+        """hyprctl can answer ok and leave the rate where it was, or commit the
+        mode a moment later; re-read until it lands or the deadline passes."""
+        waited = 0.0
+        while True:
+            panel = self.internal_panel()
+            if panel is None or panel.refresh is None:
+                return Result(False, "Internal display is unavailable")
+            if not panel.lit:
+                # Hyprland holds the mode until the panel wakes and reports the
+                # old rate until then, so there is nothing to verify yet.
+                return Result(True)
+            if abs(panel.refresh - refresh) <= SAME_RATE_HZ:
+                return Result(True)
+            if waited >= VERIFY_SECONDS:
+                return Result(False, f"Refresh rate stayed at {panel.refresh:.2f} Hz")
+            self._sleep(_VERIFY_STEP_SECONDS)
+            waited += _VERIFY_STEP_SECONDS

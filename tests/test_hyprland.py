@@ -9,7 +9,7 @@ def adapter(*items, apply=CommandResult(0, "ok", "")):  # noqa: B008 - immutable
     run = ScriptedRun(
         {"hyprctl monitors": CommandResult(0, monitors(*items), ""), "hyprctl": apply}
     )
-    return HyprlandAdapter(run), run
+    return HyprlandAdapter(run, sleep=lambda _seconds: None), run
 
 
 # --- finding the internal panel ----------------------------------------------
@@ -164,3 +164,45 @@ def test_a_lit_panel_still_verifies_its_rate():
     hypr, _ = adapter({**LAPTOP, "dpmsStatus": True})
 
     assert "stayed at 60.00 Hz" in hypr.set_refresh(165.0).message
+
+
+# --- a mode Hyprland commits a moment later ----------------------------------
+
+
+def changing_run(reads_before_change):
+    """hyprctl that reports 60 Hz for a few reads after the apply, then 165."""
+    state = {"applied": False, "reads": 0}
+
+    def run(argv):
+        if argv[:2] == ["hyprctl", "monitors"]:
+            if state["applied"]:
+                state["reads"] += 1
+            late = state["applied"] and state["reads"] > reads_before_change
+            return CommandResult(
+                0, monitors({**LAPTOP, "refreshRate": 165.001 if late else 60.001}), ""
+            )
+        state["applied"] = True
+        return CommandResult(0, "ok", "")
+
+    return run
+
+
+def test_a_change_committed_a_moment_later_is_verified():
+    """Right after a modeset Hyprland can report the old rate for a moment;
+    that was shown as "stayed at 60.00 Hz" while the screen went to 165."""
+    naps = []
+
+    result = HyprlandAdapter(changing_run(3), sleep=naps.append).set_refresh(165.0)
+
+    assert result.ok
+    assert len(naps) == 3
+
+
+def test_a_change_that_never_lands_fails_after_the_deadline():
+    naps = []
+
+    result = HyprlandAdapter(changing_run(10**6), sleep=naps.append).set_refresh(165.0)
+
+    assert "stayed at 60.00 Hz" in result.message
+    assert sum(naps) <= 2.0
+    assert sum(naps) >= 1.0

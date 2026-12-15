@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import time
+from collections.abc import Callable
 from dataclasses import dataclass
 
 from ..refresh import resolve_refresh
@@ -27,9 +29,9 @@ class Snapshot:
 
 
 class SystemAdapters:
-    def __init__(self, run: Run = run_command) -> None:
+    def __init__(self, run: Run = run_command, sleep: Callable[[float], None] = time.sleep) -> None:
         self.power = PowerProfilesAdapter(run)
-        self.display = HyprlandAdapter(run)
+        self.display = HyprlandAdapter(run, sleep)
 
     def snapshot(self) -> Snapshot:
         panel = self.display.internal_panel()
@@ -46,7 +48,12 @@ class SystemAdapters:
         panel = self.display.internal_panel()
         if panel is None or not panel.modes:
             return Result(False, "Internal display is unavailable")
-        return self.display.set_refresh(resolve_refresh(target, list(panel.modes)))
+        try:
+            refresh = resolve_refresh(target, list(panel.modes))
+        except (ValueError, TypeError):
+            # A hand-written target the panel cannot resolve, such as "max".
+            return Result(False, f"Refresh target is not valid: {target}")
+        return self.display.set_refresh(refresh)
 
     def available_power_profiles(self) -> list[str]:
         return self.power.available()

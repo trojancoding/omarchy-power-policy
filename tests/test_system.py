@@ -10,7 +10,7 @@ def machine(*panels):
             "powerprofilesctl get": CommandResult(0, "balanced\n", ""),
         }
     )
-    return SystemAdapters(run), run
+    return SystemAdapters(run, sleep=lambda _seconds: None), run
 
 
 def test_a_snapshot_reads_each_source_once():
@@ -45,3 +45,14 @@ def test_a_refresh_target_resolves_to_an_advertised_rate():
     system.set_refresh("highest")
 
     assert any("2560x1600@165.00" in " ".join(argv) for argv in run.calls)
+
+
+def test_a_target_that_cannot_be_resolved_fails_plainly():
+    """A hand-written "max" used to raise out of the command, which then
+    replied with a traceback instead of JSON."""
+    system, run = machine(LAPTOP)
+
+    result = system.set_refresh("max")
+
+    assert result == Result(False, "Refresh target is not valid: max")
+    assert run.count("hyprctl eval") == 0
