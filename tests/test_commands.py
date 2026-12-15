@@ -117,6 +117,147 @@ def test_an_older_config_with_retired_fields_still_loads(session):
     assert status["automaticApply"] is True
 
 
+# --- config update: the settings view -----------------------------------------
+
+
+def update(session, payload):
+    return session.run("config", "update", json.dumps(payload))
+
+
+def shared_config(session):
+    session.config_path.write_text(
+        json.dumps(
+            {
+                "version": 1,
+                "automaticApply": True,
+                "mappings": {"onBattery": "x", "pluggedIn": "x"},
+                "profiles": [
+                    {"id": "x", "name": "Mine", "powerProfile": "balanced", "refreshTarget": 60}
+                ],
+            }
+        )
+    )
+
+
+def test_status_lists_what_the_settings_can_offer(session):
+    _, status = session.run("status")
+
+    assert status["availablePowerProfiles"] == ["performance", "balanced", "power-saver"]
+    assert status["internalModes"] == [60.0, 165.0]
+
+
+def test_status_without_an_internal_panel_offers_no_rates(session):
+    session.machine.modes = None
+
+    _, status = session.run("status")
+
+    assert status["internalModes"] is None
+
+
+def test_config_update_saves_a_partial_settings_update(session):
+    code, status = update(session, {"pluggedIn": {"refreshTarget": 120}})
+    saved = json.loads(session.config_path.read_text())
+    plugged = next(p for p in status["profiles"] if p["id"] == "plugged-in")
+
+    assert code == 0
+    assert next(p for p in saved["profiles"] if p["id"] == "plugged-in")["refreshTarget"] == 120
+    assert plugged["resolvedRefreshHz"] == 165.0
+
+
+def test_a_refused_update_writes_nothing(session):
+    update(session, {"automaticApply": True})
+    before = session.config_path.read_bytes()
+
+    code, reply = update(session, {"pluggedIn": {"refreshTarget": 5000}})
+
+    assert code == 2
+    assert "1000" in reply["message"]
+    assert session.config_path.read_bytes() == before
+
+
+def test_a_power_profile_the_daemon_does_not_offer_is_refused(session):
+    code, _ = update(session, {"onBattery": {"powerProfile": "turbo"}})
+
+    assert code == 2
+    assert not session.config_path.exists()
+
+
+def test_an_edit_before_any_config_exists_seeds_then_edits(session):
+    update(session, {"onBattery": {"powerProfile": "balanced"}})
+    saved = json.loads(session.config_path.read_text())
+
+    assert [p["id"] for p in saved["profiles"]] == ["on-battery", "plugged-in"]
+    assert saved["profiles"][0]["powerProfile"] == "balanced"
+    assert saved["profiles"][1]["powerProfile"] == "performance"
+
+
+def test_editing_the_profile_in_effect_applies_it_now(session):
+    session.run("sync")  # sign-in on AC applies plugged-in
+    session.machine.calls.clear()
+
+    _, status = update(session, {"pluggedIn": {"powerProfile": "balanced"}})
+
+    assert ("power", "balanced") in session.machine.calls
+    assert "power_profile" in status["lastReport"]["applied"]
+
+
+def test_editing_another_profile_applies_nothing(session):
+    session.run("sync")
+    session.machine.calls.clear()
+
+    update(session, {"onBattery": {"refreshTarget": "highest"}})
+
+    assert session.machine.calls == []
+
+
+def test_system_default_means_an_edit_applies_nothing(session):
+    session.run("use", "system-default")
+
+    update(session, {"pluggedIn": {"powerProfile": "balanced"}})
+
+    assert session.machine.calls == []
+
+
+def test_splitting_the_shared_profile_in_effect_moves_the_selection(session):
+    shared_config(session)
+    session.run("sync")  # on AC: selection "x"
+    session.machine.calls.clear()
+
+    _, status = update(session, {"pluggedIn": {"powerProfile": "performance"}})
+
+    assert status["activeSelection"] == "plugged-in"
+    assert ("power", "performance") in session.machine.calls
+
+
+def test_splitting_off_the_other_source_keeps_the_selection(session):
+    shared_config(session)
+    session.run("sync")
+    session.machine.calls.clear()
+
+    _, status = update(session, {"onBattery": {"powerProfile": "power-saver"}})
+
+    assert status["activeSelection"] == "x"
+    assert session.machine.calls == []
+
+
+def test_a_config_update_that_cannot_get_the_config_lock_is_busy(session, monkeypatch):
+    import fcntl
+
+    from omarchy_power_policy import state
+
+    update(session, {"automaticApply": True})
+    before = session.config_path.read_bytes()
+    monkeypatch.setattr(state, "LOCK_TIMEOUT_SECONDS", 0.1)
+    with open(state.config_lock_path(session.config_path), "a") as holder:
+        fcntl.flock(holder, fcntl.LOCK_EX)
+
+        code, reply = update(session, {"automaticApply": False})
+
+    assert code == 1
+    assert "busy" in reply["message"]
+    assert session.config_path.read_bytes() == before
+
+
 # --- sync: what the shell service calls on every event -----------------------
 
 

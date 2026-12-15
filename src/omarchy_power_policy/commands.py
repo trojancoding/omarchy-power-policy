@@ -6,7 +6,7 @@ from __future__ import annotations
 import json
 from collections.abc import Callable
 from contextlib import suppress
-from dataclasses import dataclass, replace
+from dataclasses import dataclass
 from pathlib import Path
 from typing import Protocol
 
@@ -23,7 +23,8 @@ from .policy import (
     selected_profile,
 )
 from .refresh import resolve_refresh
-from .state import locked_runtime, read_runtime, runtime_path
+from .settings import SOURCES, SettingsError, apply_update, parse_update
+from .state import config_lock_path, exclusive_lock, locked_runtime, read_runtime, runtime_path
 
 
 class UsageError(Exception):
@@ -71,6 +72,9 @@ def status(ctx: Context, runtime: dict | None = None) -> dict:
         },
         # What is in effect, as opposed to what the profile asks for.
         "actual": {"powerProfile": snapshot.power_profile, "refreshHz": snapshot.refresh_hz},
+        # What the settings view can offer.
+        "availablePowerProfiles": ctx.machine.available_power_profiles(),
+        "internalModes": snapshot.internal_modes,
     }
 
 
@@ -116,17 +120,54 @@ def sync(ctx: Context, event: str | None = None) -> dict:
 
 
 def update_config(ctx: Context, action: str, update_json: str) -> dict:
+    """Change persistent settings: automaticApply, and each power source's
+    power profile and refresh target. The profile in effect is applied again
+    when its settings change."""
     if action != "update":
         raise UsageError("Expected config update <json>")
     try:
         update = json.loads(update_json)
     except json.JSONDecodeError:
         raise UsageError("Configuration update must be JSON") from None
-    if not isinstance(update, dict) or set(update) != {"automaticApply"}:
-        raise UsageError("Only automaticApply can be updated")
-    config = replace(ctx.load(), automatic_apply=bool(update["automaticApply"]))
-    save_config(ctx.config_path, config)
-    return status(ctx)
+    # Config before runtime state, always: sync and use never take this lock.
+    with exclusive_lock(config_lock_path(ctx.config_path)):
+        available = ctx.machine.available_power_profiles()
+        try:
+            parsed = parse_update(update, available)
+        except SettingsError as error:
+            raise UsageError(str(error)) from None
+        current = (
+            load_config(ctx.config_path)
+            if ctx.config_path.exists()
+            else load_config(ctx.config_path, available)
+        )
+        config, forks = apply_update(current, parsed, available)
+        save_config(ctx.config_path, config)
+        edited = [key for key in SOURCES if key in parsed]
+        if not edited:
+            return status(ctx)
+        with locked_runtime(ctx.state_path) as runtime:
+            _apply_edited(ctx, config, runtime, edited, forks)
+    return status(ctx, runtime)
+
+
+def _apply_edited(
+    ctx: Context, config: Config, runtime: dict, edited: list[str], forks: dict[str, str]
+) -> None:
+    """Apply an edited profile again if it is the one in effect."""
+    source = ctx.power_source()
+    for key in edited:
+        profile_id = config.battery_profile_id if key == "onBattery" else config.plugged_profile_id
+        selection = runtime["activeSelection"]
+        # A shared profile in effect was split: on this source, its copy is
+        # what is in effect now.
+        if selection is not None and forks.get(key) == selection and SOURCES[key] == source:
+            runtime["activeSelection"] = selection = profile_id
+        profile = config.profile(profile_id)
+        if profile is not None and selection == profile_id:
+            report = apply_profile(profile, ctx.machine, ctx.machine.snapshot().capabilities)
+            runtime["lastReport"] = report.to_dict()
+            return
 
 
 def _automatic_apply(

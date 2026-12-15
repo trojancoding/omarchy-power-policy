@@ -3,7 +3,8 @@
 status                current state, for the panel
 use <profile-id>      apply a profile now ("system-default" stops applying)
 sync [display]        what the shell service calls on power and display events
-config update <json>  change a persistent option ({"automaticApply": bool})
+config update <json>  change settings: {"automaticApply": bool, "onBattery" /
+                      "pluggedIn": {"powerProfile": ..., "refreshTarget": ...}}
 """
 
 from __future__ import annotations
