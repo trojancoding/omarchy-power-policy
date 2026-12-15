@@ -94,3 +94,30 @@ def test_a_lock_released_before_the_deadline_is_taken(tmp_path):
         runtime["activeSelection"] = "on-battery"
 
     assert read_runtime(path)["activeSelection"] == "on-battery"
+
+
+# --- the config lock ---------------------------------------------------------
+
+
+def test_the_config_lock_lives_beside_the_config(tmp_path):
+    from omarchy_power_policy.state import config_lock_path
+
+    assert config_lock_path(tmp_path / "power-policy.json") == tmp_path / "power-policy.json.lock"
+
+
+def test_the_config_lock_gives_up_at_a_deadline(tmp_path):
+    """Saving settings must not wait forever behind a stuck save."""
+    import time
+
+    from omarchy_power_policy.state import StateBusy, config_lock_path, exclusive_lock
+
+    lock_path = config_lock_path(tmp_path / "power-policy.json")
+    holder = open(lock_path, "a")  # noqa: SIM115
+    fcntl.flock(holder, fcntl.LOCK_EX)
+    started = time.monotonic()
+
+    with pytest.raises(StateBusy), exclusive_lock(lock_path, timeout=0.2):
+        pass
+
+    assert time.monotonic() - started < 2
+    holder.close()

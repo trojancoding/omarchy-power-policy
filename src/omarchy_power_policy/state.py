@@ -60,6 +60,21 @@ class StateBusy(Exception):
     """Another command held the state for longer than the deadline."""
 
 
+def config_lock_path(config_path: Path) -> Path:
+    """The lock a settings save holds while it reads, changes and writes."""
+    return config_path.with_name(config_path.name + ".lock")
+
+
+@contextmanager
+def exclusive_lock(lock_path: Path, timeout: float | None = None):
+    """Hold `lock_path` exclusively; give up after `timeout` seconds
+    (LOCK_TIMEOUT_SECONDS by default) with StateBusy."""
+    lock_path.parent.mkdir(parents=True, exist_ok=True)
+    with open(lock_path, "a") as lock:
+        _acquire(lock, LOCK_TIMEOUT_SECONDS if timeout is None else timeout)
+        yield
+
+
 @contextmanager
 def locked_runtime(path: Path, timeout: float | None = None):
     """Read-modify-write the state while holding its lock.
@@ -69,9 +84,7 @@ def locked_runtime(path: Path, timeout: float | None = None):
     write. Nothing is written if the body raises. Waiting gives up after
     `timeout` seconds (LOCK_TIMEOUT_SECONDS by default) with StateBusy.
     """
-    path.parent.mkdir(parents=True, exist_ok=True)
-    with open(path.with_name(path.name + ".lock"), "a") as lock:
-        _acquire(lock, LOCK_TIMEOUT_SECONDS if timeout is None else timeout)
+    with exclusive_lock(path.with_name(path.name + ".lock"), timeout):
         runtime = read_runtime(path)
         yield runtime
         _write_runtime(path, runtime)
