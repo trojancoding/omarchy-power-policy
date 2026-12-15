@@ -2,43 +2,20 @@
 (qml/CommandQueue.js, run here under Node)."""
 
 import json
-import os
-import shutil
-import subprocess
 from pathlib import Path
 
-import pytest
+from fakes import run_js
 
 SOURCE = Path(__file__).parents[1] / "qml" / "CommandQueue.js"
-
-HARNESS = r"""
-const vm = require("node:vm");
-const fs = require("node:fs");
-const [source, cases] = process.argv.slice(-2);
-// `.pragma library` is a QML directive, not JavaScript.
-const code = fs.readFileSync(source, "utf8").replace(/^\.pragma .*$/m, "");
-const context = {};
-vm.runInNewContext(code, context);
-const results = JSON.parse(cases).map((steps) =>
-  steps.reduce((queue, args) => context.enqueue(queue, args), []));
-console.log(JSON.stringify(results));
-"""
 
 
 def queues(*cases):
     """The queue left after enqueuing each case's commands in order."""
-    node = shutil.which("node")
-    if node is None:
-        if os.environ.get("CI"):
-            pytest.fail("CI must run the queue tests; node is missing")
-        pytest.skip("node is not installed")
-    output = subprocess.run(
-        [node, "-e", HARNESS, str(SOURCE), json.dumps(cases)],
-        capture_output=True,
-        text=True,
-        check=True,
-    ).stdout
-    return json.loads(output)
+    return run_js(
+        SOURCE,
+        "return input.map((steps) => steps.reduce((q, args) => context.enqueue(q, args), []));",
+        cases,
+    )
 
 
 def test_only_the_last_picked_profile_waits_to_be_applied():
@@ -86,3 +63,59 @@ def test_different_commands_all_wait_in_order():
     (queue,) = queues([["use", "a"], ["sync"], ["config", "update", "{}"]])
 
     assert queue == [["use", "a"], ["sync"], ["config", "update", "{}"]]
+
+
+def config(payload):
+    return ["config", "update", json.dumps(payload, separators=(",", ":"))]
+
+
+def parsed(queue):
+    return [json.loads(args[2]) if args[0] == "config" else args for args in queue]
+
+
+def test_waiting_config_updates_merge_newest_field_wins():
+    """A toggle waiting behind a running command must survive a settings edit
+    queued after it."""
+    toggle_then_edit, two_fields, same_field = queues(
+        [config({"automaticApply": False}), config({"pluggedIn": {"refreshTarget": 120}})],
+        [
+            config({"pluggedIn": {"refreshTarget": 120}}),
+            config({"pluggedIn": {"powerProfile": "balanced"}}),
+        ],
+        [
+            config({"onBattery": {"refreshTarget": 90}}),
+            config({"onBattery": {"refreshTarget": 60}}),
+        ],
+    )
+
+    assert parsed(toggle_then_edit) == [
+        {"automaticApply": False, "pluggedIn": {"refreshTarget": 120}}
+    ]
+    assert parsed(two_fields) == [{"pluggedIn": {"refreshTarget": 120, "powerProfile": "balanced"}}]
+    assert parsed(same_field) == [{"onBattery": {"refreshTarget": 60}}]
+
+
+def test_a_merged_update_keeps_a_null_value():
+    """null means "Don't change"; it must not be dropped as missing."""
+    (queue,) = queues(
+        [
+            config({"onBattery": {"refreshTarget": 60}}),
+            config({"onBattery": {"refreshTarget": None}}),
+        ]
+    )
+
+    assert parsed(queue) == [{"onBattery": {"refreshTarget": None}}]
+
+
+def test_a_merged_update_waits_after_other_commands():
+    (queue,) = queues(
+        [config({"automaticApply": True}), ["use", "a"], config({"automaticApply": False})]
+    )
+
+    assert parsed(queue) == [["use", "a"], {"automaticApply": False}]
+
+
+def test_unparsable_config_update_is_replaced():
+    (queue,) = queues([["config", "update", "{nope"], config({"automaticApply": True})])
+
+    assert parsed(queue) == [{"automaticApply": True}]

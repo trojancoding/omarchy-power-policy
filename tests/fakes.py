@@ -3,6 +3,12 @@
 from __future__ import annotations
 
 import json
+import os
+import shutil
+import subprocess
+from pathlib import Path
+
+import pytest
 
 from omarchy_power_policy.adapters.command import CommandResult, Result
 from omarchy_power_policy.adapters.system import Snapshot
@@ -82,3 +88,34 @@ class FakeMachine:
 
     def available_power_profiles(self) -> list[str]:
         return ["performance", "balanced", "power-saver"]
+
+
+_JS_HARNESS = r"""
+const vm = require("node:vm");
+const fs = require("node:fs");
+const [source, body, input] = process.argv.slice(-3);
+// `.pragma library` is a QML directive, not JavaScript.
+const code = fs.readFileSync(source, "utf8").replace(/^\.pragma .*$/m, "");
+const context = {};
+vm.runInNewContext(code, context);
+const run = new Function("context", "input", body);
+console.log(JSON.stringify(run(context, JSON.parse(input))));
+"""
+
+
+def run_js(source: Path, body: str, payload: object) -> object:
+    """Load a QML `.pragma library` file under Node, run `body` (JavaScript
+    with `context`, the file's globals, and `input`, the JSON payload) and
+    return what it returns."""
+    node = shutil.which("node")
+    if node is None:
+        if os.environ.get("CI"):
+            pytest.fail("CI must run the JavaScript tests; node is missing")
+        pytest.skip("node is not installed")
+    output = subprocess.run(
+        [node, "-e", _JS_HARNESS, str(source), body, json.dumps(payload)],
+        capture_output=True,
+        text=True,
+        check=True,
+    ).stdout
+    return json.loads(output)
